@@ -9,7 +9,7 @@ body-classes: home-page
 ![](assets/headshot.jpg){fig-alt="Derek Wakefield"}
 :::
 ::: {.classic-text}
-## About me:
+## About me
 
 ::: {.lead-line}
 I am an Assistant Professor in the Political Science Department at Bucknell University. I received my PhD in Politics and Social Policy from Princeton University.
@@ -25,7 +25,7 @@ In my dissertation, *"Misengaged, Not Disengaged: How Campaigns Persuade Latino 
 :::
 :::
 
-## Background: {#background}
+## Background {#background}
 I received my BA in Political Science with a minor in Feminist Studies from the University of California, Santa Barbara. Before then, I was born in Austin, Texas, where my parents met. I have since lived in California, New Jersey, North Carolina, Georgia, and now Lewisburg, PA. My dad's family is Salvadoran and Anglo-American; my mom's is French-Canadian. I am incredibly grateful for all of their love and support.
 
 In my free time, I enjoy hanging out with my cats (and other people, I guess), playing video games, reading fantasy and science fiction, and putting my heart and soul into karaoke nights.

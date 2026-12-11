@@ -202,3 +202,6 @@ h2 { font-size: var(--fs-h2); }
 @media (max-width: 767px) {
   .research-page #quarto-content main.content { margin-left: calc(-1 * var(--classic-gutter)); margin-right: calc(-1 * var(--classic-gutter)); padding: 1.25rem var(--classic-gutter); }
 }
+
+/* Calmer section headings (Derek, Dec 11) */
+:root { --fs-section: clamp(1.6rem, 1.3rem + 1vw, 2.1rem); }
