@@ -112,3 +112,93 @@ a:hover { color: var(--classic-active); }
 
 /* Page titles sit above section heads, as on the old site */
 #title-block-header .title { font-size: 2.8rem; font-weight: 600; margin-top: 1.5rem; }
+
+/* ===== Polish pass (Dec 11): one left edge, fluid type, better scaling ===== */
+:root {
+  --classic-width: 1040px;
+  --classic-gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --fs-name: clamp(2rem, 1.2rem + 3.6vw, 4rem);
+  --fs-section: clamp(1.9rem, 1.3rem + 2.2vw, 3rem);
+  --fs-page: clamp(1.8rem, 1.3rem + 1.8vw, 2.6rem);
+  --fs-h2: clamp(1.45rem, 1.2rem + 0.9vw, 1.9rem);
+}
+body { font-size: clamp(1rem, 0.95rem + 0.25vw, 1.15rem); }
+
+/* Shared column: nav, name and content all start at the same left edge */
+.navbar .navbar-container,
+#quarto-content.page-columns {
+  max-width: var(--classic-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--classic-gutter);
+  padding-right: var(--classic-gutter);
+}
+#quarto-content.page-columns { display: block; }
+#quarto-content main.content { max-width: none; margin: 0; padding: 0; }
+.navbar .navbar-brand-container { margin: 0 !important; padding: 0; }
+.navbar .navbar-brand { margin: 0; padding: 0; }
+.navbar .navbar-nav { margin-left: 0; padding-left: 0; }
+.navbar .nav-item:first-child .nav-link { padding-left: 0 !important; }
+.navbar .navbar-title { font-size: var(--fs-name); }
+
+/* Search icon joins the nav row, at its right end */
+.navbar #quarto-search { order: 1; margin-left: auto; }
+
+/* Readable line length on wide screens */
+main p, main li { max-width: 70ch; }
+
+/* Type scale */
+h2 { font-size: var(--fs-h2); }
+#title-block-header .title { font-size: var(--fs-page); }
+.classic-about .classic-text h2,
+.home-page h2#background { font-size: var(--fs-section); text-align: left; }
+
+/* Photo top lines up with the top of "About me:" */
+.classic-about { margin-top: 2.5rem; }
+.classic-about .classic-photo p { margin: 0; }
+.classic-about .classic-photo img { display: block; margin-top: 0.55rem; }
+.classic-about .classic-text h2 { line-height: 1.1; margin-bottom: 1rem; }
+
+/* Phones: lighter header, smaller photo beside the heading and lead line */
+@media (max-width: 767px) {
+  .navbar { padding-top: 0.35rem; padding-bottom: 0.75rem; }
+  .navbar .navbar-title { font-size: var(--fs-name); white-space: nowrap; }
+  .navbar .navbar-toggler { order: 3; margin-left: 0.5rem; }
+  .navbar #quarto-search { order: 2; }
+  .navbar .navbar-brand-container { order: 1; width: auto; flex: 1; margin-top: 0; }
+  .navbar .navbar-collapse { order: 4; }
+  .classic-about { display: block; margin-top: 1.5rem; }
+  .classic-about .classic-photo { float: left; width: 38%; margin: 0 1rem 0.5rem 0; }
+  .classic-about .classic-photo img { margin-top: 0.3rem; }
+  .classic-about .classic-text h2 { font-size: 1.9rem; }
+  .classic-about::after { content: ""; display: block; clear: both; }
+  .home-page h2#background { font-size: 1.9rem; }
+}
+
+/* Fixes after preview */
+.navbar .navbar-collapse { order: 0; }
+.navbar #quarto-search { order: 1; margin-left: auto; }
+.navbar .navbar-brand-container { order: 2; }
+.research-page #quarto-content main.content {
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+@media (max-width: 767px) {
+  .navbar .navbar-brand-container { order: 1; min-width: 0; }
+  .navbar #quarto-search { order: 2; margin-left: auto; }
+  .navbar .navbar-toggler { order: 3; }
+  .navbar .navbar-collapse { order: 4; }
+  .navbar .navbar-title { font-size: 1.55rem; }
+  .classic-about .classic-text h2 { font-size: 1.6rem; margin-bottom: 0.6rem; }
+  .classic-about .lead-line { font-size: 1.1rem; }
+}
+.navbar { padding-left: 0 !important; padding-right: 0 !important; }
+/* Panel extends outward so its text keeps the shared left edge */
+.research-page #quarto-content main.content {
+  margin-left: calc(-1 * clamp(1.25rem, 3vw, 2.5rem));
+  margin-right: calc(-1 * clamp(1.25rem, 3vw, 2.5rem));
+}
+@media (max-width: 767px) {
+  .research-page #quarto-content main.content { margin-left: calc(-1 * var(--classic-gutter)); margin-right: calc(-1 * var(--classic-gutter)); padding: 1.25rem var(--classic-gutter); }
+}
