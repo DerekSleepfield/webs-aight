@@ -1,5 +1,6 @@
 ---
 title: "Research"
+body-classes: research-page
 ---
 
 ## Dissertation

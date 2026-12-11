@@ -17,6 +17,7 @@ website:
   twitter-card: true
   navbar:
     background: light
+    title: "Derek Wakefield"
     pinned: true
     left:
       - text: "Home"
@@ -43,15 +44,16 @@ website:
 
 format:
   html:
+    include-in-header:
+      - fonts.html
     include-after-body:
       - feedback-bubble.html
-      - theme-switcher.html
       - analytics.html
     theme: cosmo
     css:
       - styles.css
-      - themes.css
-    toc: true
+      - classic.css
+    toc: false
     toc-location: right
     fig-cap-location: bottom
     code-link: true
