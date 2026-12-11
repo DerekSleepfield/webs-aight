@@ -250,11 +250,6 @@ main code:not(pre code) {
   font-size: 0.88em;
 }
 
-/* 5. Feedback button shrinks to an icon on phones so it doesn't cover text */
-@media (max-width: 767px) {
-  .bob-chirp .bob-chirp-label { display: none; }
-  .bob-chirp { padding: 8px 10px !important; }
-}
 footer.footer { background: var(--classic-cream); margin-top: 4rem; }
 footer.footer .nav-footer {
   max-width: var(--classic-width) !important;
@@ -264,5 +259,3 @@ footer.footer .nav-footer {
 }
 footer.footer .nav-footer-left { text-align: left; }
 footer.footer .nav-footer-left p { margin: 0; }
-/* Feedback button in the site font */
-.bob-chirp { font-family: "Poppins", sans-serif !important; color: var(--classic-navy) !important; background: var(--classic-cream) !important; }

@@ -47,7 +47,6 @@ format:
     include-in-header:
       - fonts.html
     include-after-body:
-      - feedback-bubble.html
       - analytics.html
     theme: cosmo
     css:
