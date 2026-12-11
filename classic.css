@@ -210,3 +210,59 @@ h2 { font-size: var(--fs-h2); }
 .research-page #quarto-content main.content { background: transparent; padding: 0; margin: 0; }
 .classic-about .lead-line { font-size: 1.15em; font-weight: 400; }
 @media (max-width: 767px) { .classic-about .lead-line { font-size: 1.08em; } }
+
+/* ===== Audit fixes (Dec 11) ===== */
+
+/* 1. Tablet widths (768-991px) collapse the nav too: use the phone header layout there */
+@media (max-width: 991.98px) {
+  .navbar { padding-top: 0.35rem; padding-bottom: 0.75rem; }
+  .navbar .navbar-brand-container { order: 1; width: auto; flex: 1; min-width: 0; margin-top: 0; }
+  .navbar .navbar-title { font-size: clamp(1.55rem, 1rem + 2.4vw, 2.4rem); white-space: nowrap; }
+  .navbar #quarto-search { order: 2; margin-left: auto; }
+  .navbar .navbar-toggler { order: 3; margin-left: 0.5rem; }
+  .navbar .navbar-collapse { order: 4; width: 100%; }
+  .navbar .navbar-nav .nav-link { padding-left: 0 !important; }
+}
+
+/* 2. Footer: same column as the content, with breathing room above */
+.nav-footer {
+  margin-top: 4rem;
+  padding-left: max(var(--classic-gutter), calc((100vw - var(--classic-width)) / 2 + var(--classic-gutter)));
+  padding-right: max(var(--classic-gutter), calc((100vw - var(--classic-width)) / 2 + var(--classic-gutter)));
+}
+.nav-footer .nav-footer-left, .nav-footer .nav-footer-right { padding: 0; }
+
+/* 3. Consistent rhythm: page title, then sections */
+#title-block-header { margin-bottom: 2rem; }
+main h2 { margin-top: 3rem; margin-bottom: 1rem; }
+main h3 { margin-top: 1.75rem; margin-bottom: 0.4rem; }
+#title-block-header + section > h2:first-child,
+#title-block-header + h2,
+main > section:first-of-type > h2:first-child { margin-top: 0; }
+.home-page h2#background { margin-top: 3.5rem; }
+
+/* 4. Inline code (R package names) in site colors, not Bootstrap pink */
+main code:not(pre code) {
+  color: var(--classic-navy);
+  background: var(--classic-cream);
+  padding: 0.05em 0.35em;
+  border-radius: 3px;
+  font-size: 0.88em;
+}
+
+/* 5. Feedback button shrinks to an icon on phones so it doesn't cover text */
+@media (max-width: 767px) {
+  .bob-chirp .bob-chirp-label { display: none; }
+  .bob-chirp { padding: 8px 10px !important; }
+}
+footer.footer { background: var(--classic-cream); margin-top: 4rem; }
+footer.footer .nav-footer {
+  max-width: var(--classic-width) !important;
+  margin: 0 auto !important;
+  padding: 1rem var(--classic-gutter) !important;
+  background: transparent;
+}
+footer.footer .nav-footer-left { text-align: left; }
+footer.footer .nav-footer-left p { margin: 0; }
+/* Feedback button in the site font */
+.bob-chirp { font-family: "Poppins", sans-serif !important; color: var(--classic-navy) !important; background: var(--classic-cream) !important; }
