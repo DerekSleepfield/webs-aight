@@ -205,3 +205,8 @@ h2 { font-size: var(--fs-h2); }
 
 /* Calmer section headings (Derek, Dec 11) */
 :root { --fs-section: clamp(1.6rem, 1.3rem + 1vw, 2.1rem); }
+
+/* Research on plain white; lead paragraph toned down (Derek, Dec 11) */
+.research-page #quarto-content main.content { background: transparent; padding: 0; margin: 0; }
+.classic-about .lead-line { font-size: 1.15em; font-weight: 400; }
+@media (max-width: 767px) { .classic-about .lead-line { font-size: 1.08em; } }
