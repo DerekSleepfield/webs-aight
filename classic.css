@@ -259,3 +259,6 @@ footer.footer .nav-footer {
 }
 footer.footer .nav-footer-left { text-align: left; }
 footer.footer .nav-footer-left p { margin: 0; }
+
+/* Research is now a plain white page: show its title like every other page */
+.research-page #title-block-header { display: block; }
