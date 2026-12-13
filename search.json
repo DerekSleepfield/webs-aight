@@ -1,17 +1,269 @@
 [
   {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Download CV (PDF)"
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "University Teaching Award (Princeton, 2020). Received as Head Teaching Assistant for American Politics (POL 220) with Paul Frymer. The class transitioned from in-person to remote midway through the semester as COVID hit. I held the same pedagogy and emphasis on participation, and found students were hungry for the kind of community and academic discourse the pandemic had cut off.\nBest of Access, Diversity, and Inclusion (BADI) Award (Princeton, 2022). For co-founding Students of Color and Allies in 2019 — with fellow graduate students Sonya Chen, Sonny Kim, and Rikio Inouye — and for related advocacy in the Politics Department on access, diversity, and inclusion."
+  },
+  {
+    "objectID": "teaching.html#recognition",
+    "href": "teaching.html#recognition",
+    "title": "Teaching",
+    "section": "",
+    "text": "University Teaching Award (Princeton, 2020). Received as Head Teaching Assistant for American Politics (POL 220) with Paul Frymer. The class transitioned from in-person to remote midway through the semester as COVID hit. I held the same pedagogy and emphasis on participation, and found students were hungry for the kind of community and academic discourse the pandemic had cut off.\nBest of Access, Diversity, and Inclusion (BADI) Award (Princeton, 2022). For co-founding Students of Color and Allies in 2019 — with fellow graduate students Sonya Chen, Sonny Kim, and Rikio Inouye — and for related advocacy in the Politics Department on access, diversity, and inclusion."
+  },
+  {
+    "objectID": "teaching.html#instructor-of-record",
+    "href": "teaching.html#instructor-of-record",
+    "title": "Teaching",
+    "section": "Instructor of Record",
+    "text": "Instructor of Record\n\nQuantitative Analysis (Undergraduate, POL 296)\nBucknell University (Spring 2026)\nFoundations of data analysis for political science research. Students learn R using dplyr and ggplot2 — importing, tidying, transforming, joining, and visualizing data — alongside research design and quantitative methods. Across four problem sets and a semester-long research project, students move from exploratory analysis to producing a literature review, research design, and pre-analysis plan on a topic of their own choosing. By the end of the class, students can read, critique, and produce empirical political science.\n\n\nRace and Ethnic Politics in the US (Undergraduate, POL 246)\nBucknell University (Fall 2025)\nWhy our identities matter (or don’t) for our politics. The course examines the processes that create, cultivate, politicize, and activate identities across race, ethnicity, gender, sexuality, and religion. Topics span Black, Latino, Asian American, MENA, Indigenous, and LGBTQ+ politics; intersectionality and racial triangulation; racial capitalism; whiteness and white backlash; and constructivist theories of identity. Students complete weekly reading memos, a research paper with peer review, and a group presentation.\n\n\nIntroduction to American Politics (Undergraduate, POL 140)\nBucknell University (Fall 2025, Spring 2026, Fall 2026)\nAmerican government and politics, with a focus on the contemporary United States. Topics: the Constitution, federalism, the separation of powers, civil liberties and civil rights, Congress, the Presidency, the executive branch, the courts, public opinion and voting, parties, interest groups, and economic and foreign policy. The course pairs textbook fundamentals with weekly memos in which students bring their own reactions, experiences, and political views to the course material.\n\n\nIntroduction to Data Analysis using R (Undergraduate and graduate, POL 394/585)\nEmory University (Spring 2024, Spring 2025)\nThe basics of data analysis and how to apply those skills toward research objectives. Topics: the structure of data, R coding using dplyr and ggplot, cleaning data, and producing effective regression tables and visualizations. By the end of the class, students have the skills to read and critically analyze academic research and to present detailed analyses of their own results.\n\n\nLatinx Politics (Undergraduate, POL 347)\nEmory University (Fall 2023, co-instructed with Bernard Fraga)\nThe past, present, and future of Hispanic and Latina/o/x politics in the United States. Topics: history of conquest, colonization, and immigration; cultural and institutional forces generating and sustaining Latina/o/x identities; differences and similarities across Mexican, Puerto Rican, Cuban, Dominican, Central American, and other origin groups; political preferences, behaviors, and representation; and how the growing Latina/o/x population will shape American politics going forward."
+  },
+  {
+    "objectID": "teaching.html#teaching-assistant",
+    "href": "teaching.html#teaching-assistant",
+    "title": "Teaching",
+    "section": "Teaching Assistant",
+    "text": "Teaching Assistant\n\nThe Presidency and the Executive (POL 325)\nPrinceton University (Fall 2022, with Lauren Wright)\nPersonal and institutional aspects of the American presidency: origin, nature, uses, and limits of presidential power; the presidential selection process; relationships between the President and other political actors — Congress, the press, executive-branch agencies, and the public; presidential accountability; and the importance of presidential personality.\n\n\nQualitative Methods (Graduate, POL 506)\nPrinceton University (Spring 2021, with Layna Mosley)\nThe use of qualitative methods in social science research. Topics: research design, elite interviews and interviews with members of the mass public, archival and secondary materials, and the ethics of research involving human participants. The course emphasizes qualitative approaches as part of multi-method research projects, drawing examples from across the political science discipline.\n\n\nIntroduction to American Politics (Undergraduate, POL 220)\nPrinceton University, Head Teaching Assistant\n\nFall 2020 — with Sarah Staszak\nSpring 2020 — with Paul Frymer\n\nThe institutions and political processes of American government and democracy: the Constitution and American political tradition, federalism, political institutions, elections and representation, interest groups and social movements, civil rights and liberties, and the politics of public policy. The course frequently engages with real-world elections and current examples.\n\n\nJunior Paper Workshops (Undergraduate, POL 300)\nPrinceton University (Fall 2019)\nA workshop for students working on yearlong junior paper projects while learning a variety of methodological approaches. I assisted LaFleur Stephens-Dougan with the workshop on race and ethnic politics, and Joanna Wuest with the workshop on law and civil rights."
+  },
+  {
+    "objectID": "apps/2026-05-11-design-directions.html",
+    "href": "apps/2026-05-11-design-directions.html",
+    "title": "Seven design directions",
+    "section": "",
+    "text": "Redirecting to the standalone page…"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Derek Wakefield",
+    "section": "",
+    "text": "I am an Assistant Professor in the Political Science Department at Bucknell University. I received my PhD in Politics and Social Policy from Princeton University.\n\nI study American political behavior, race and ethnic politics, political psychology, and political communication, with a specific focus on Latino politics.\nIn my dissertation, “Misengaged, Not Disengaged: How Campaigns Persuade Latino Voters with Economic Messaging,” I address why Latino voters have not shifted toward Democrats despite partisan polarization on immigration and racial issues. Using CMAG television ad data, I show that Latinos are disproportionately exposed to immigration messaging over economic and social-service topics. In three survey experiments with nationally representative samples, I find that immigration rhetoric tends to be more polarizing than persuasive, while economic and social-service messaging from either party has greater persuasive potential. Campaigning on and enacting such policies, I argue, may be the key to addressing disengagement among Latino voters.\n\nRead more about my research → CV Email"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Derek Wakefield",
+    "section": "",
+    "text": "I am an Assistant Professor in the Political Science Department at Bucknell University. I received my PhD in Politics and Social Policy from Princeton University.\n\nI study American political behavior, race and ethnic politics, political psychology, and political communication, with a specific focus on Latino politics.\nIn my dissertation, “Misengaged, Not Disengaged: How Campaigns Persuade Latino Voters with Economic Messaging,” I address why Latino voters have not shifted toward Democrats despite partisan polarization on immigration and racial issues. Using CMAG television ad data, I show that Latinos are disproportionately exposed to immigration messaging over economic and social-service topics. In three survey experiments with nationally representative samples, I find that immigration rhetoric tends to be more polarizing than persuasive, while economic and social-service messaging from either party has greater persuasive potential. Campaigning on and enacting such policies, I argue, may be the key to addressing disengagement among Latino voters.\n\nRead more about my research → CV Email"
+  },
+  {
+    "objectID": "index.html#background",
+    "href": "index.html#background",
+    "title": "Derek Wakefield",
+    "section": "Background",
+    "text": "Background\nI received my BA in Political Science with a minor in Feminist Studies from the University of California, Santa Barbara. Before then, I was born in Austin, Texas, where my parents met. I have since lived in California, New Jersey, North Carolina, Georgia, and now Lewisburg, PA. My dad’s family is Salvadoran and Anglo-American; my mom’s is French-Canadian. I am incredibly grateful for all of their love and support.\nIn my free time, I enjoy hanging out with my cats (and other people, I guess), playing video games, reading fantasy and science fiction, and putting my heart and soul into karaoke nights."
+  },
+  {
+    "objectID": "presentations/bobology/2026-05-09-introduction-to-bobology.html",
+    "href": "presentations/bobology/2026-05-09-introduction-to-bobology.html",
+    "title": "Lecture 1: Introduction to Bobology",
+    "section": "",
+    "text": "Opening the slide deck (PDF)… or switch to the long-form lecture."
+  },
+  {
+    "objectID": "presentations/bobology/2026-05-22-bobbish.html",
+    "href": "presentations/bobology/2026-05-22-bobbish.html",
+    "title": "Lecture 4: Bobbish",
+    "section": "",
+    "text": "Opening the slide deck (PDF)… or switch to the long-form lecture (4 voices)."
+  },
+  {
+    "objectID": "presentations/bobology/2026-05-19-wand-and-hand.html",
+    "href": "presentations/bobology/2026-05-19-wand-and-hand.html",
+    "title": "Lecture 5: The Wand and the Hand",
+    "section": "",
+    "text": "Opening the slide deck (PDF)… or switch to the written article."
+  },
+  {
+    "objectID": "games/2026-05-10-wor-gems.html",
+    "href": "games/2026-05-10-wor-gems.html",
+    "title": "Wor Gems",
+    "section": "",
+    "text": "Redirecting to the standalone page…"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Princeton DataSpace\n\nLatino voters are usually assumed to trend Democratic, yet between a quarter and a third consistently back Republicans — including Republicans who use inflammatory rhetoric about immigrants. Latino independents, meanwhile, are one of the lowest-participating groups in American elections, and their persistent non-partisanship suggests that more immigration messaging is unlikely to move them. Issue polls show Latinos rank economic concerns (jobs, taxes, inflation) and social-service spending (healthcare, education) above immigration. My dissertation asks whether economic and social-service appeals can persuade and engage these voters.\nI argue these appeals can land precisely because Latinos have been relatively underexposed to them. Using television ads from CMAG/Kantar Media (via the Wisconsin Advertising Project and the Wesleyan Media Project), I find that Democratic Spanish-language ads concentrate on immigration and neglect economic and social-service topics, while Republican Spanish-language ads span a wider range — economics, social services, even pro-immigrant stances. Democrats still hold a roughly 5-to-1 Spanish-language ad-volume advantage, but they spend that advantage on a narrow message."
+  },
+  {
+    "objectID": "research.html#dissertation",
+    "href": "research.html#dissertation",
+    "title": "Research",
+    "section": "",
+    "text": "Princeton DataSpace\n\nLatino voters are usually assumed to trend Democratic, yet between a quarter and a third consistently back Republicans — including Republicans who use inflammatory rhetoric about immigrants. Latino independents, meanwhile, are one of the lowest-participating groups in American elections, and their persistent non-partisanship suggests that more immigration messaging is unlikely to move them. Issue polls show Latinos rank economic concerns (jobs, taxes, inflation) and social-service spending (healthcare, education) above immigration. My dissertation asks whether economic and social-service appeals can persuade and engage these voters.\nI argue these appeals can land precisely because Latinos have been relatively underexposed to them. Using television ads from CMAG/Kantar Media (via the Wisconsin Advertising Project and the Wesleyan Media Project), I find that Democratic Spanish-language ads concentrate on immigration and neglect economic and social-service topics, while Republican Spanish-language ads span a wider range — economics, social services, even pro-immigrant stances. Democrats still hold a roughly 5-to-1 Spanish-language ad-volume advantage, but they spend that advantage on a narrow message."
+  },
+  {
+    "objectID": "research.html#publications",
+    "href": "research.html#publications",
+    "title": "Research",
+    "section": "Publications",
+    "text": "Publications\n\n“It’s the Economy: The Effect of Economic Policy Appeals on Latino Independents”\nPolitical Behavior (2025). Free read · DOI\n\nStudies of minority voters have long considered the role of both ethnic identities and economic interests. However, research on Latino voters emphasizes ethnic identity and the related issue of immigration while downplaying the potential persuasive effect of rhetoric on economics, such as jobs and inflation, and on social services, such as healthcare and education. To address this gap, I fielded three survey experiments with online samples of Latino Democrats, independents, and Republicans, who evaluated candidate messages that varied in their partisan source and policy rhetoric. While Latino Democrats and Republicans positively evaluated in-party messages regardless of policy, Latino independents reacted most positively to either party’s economic messages. Meanwhile, both positive and negative messages about undocumented immigration were generally more polarizing than persuasive. These findings demonstrate the need for more research on the potential persuasive effects of economic appeals on Latinos and other groups.\n\n\n\n“Partisan Change with Generational Turnover: Latino Party Identification from 1989 to 2023”\nWith Bernard Fraga and Colin Fisk. Journal of Race, Ethnicity, and Politics (2025). DOI\n\nNarratives and studies of Latino partisanship often emphasize Democratic identification, but some have recently suggested a shift towards Republicans. We address these by examining Latino party identification over a 34-year period, leveraging 35 national surveys with a total of over 103,000 Latino respondents along with Census data to create post-stratified survey weights to correct for biases. We emphasize changing partisanship over time by nativity, birth cohorts, and by national origin. From 2000 to 2012, we observed a slight overall increase in Democratic identification and a decrease in Republican identification, but this was driven by foreign-born Latinos. After 2012, we see declining Democratic identification overall, greater Republican identification among foreign-born and older native-born Latinos, and accelerating Independent identification among native-born Millennial and Gen Z Latinos. These results show that generational turnover and differences by nativity challenge extant theories of Latino partisan change over time."
+  },
+  {
+    "objectID": "research.html#working-papers",
+    "href": "research.html#working-papers",
+    "title": "Research",
+    "section": "Working Papers",
+    "text": "Working Papers\n\n“Not Sure Is Not Moderate: Latinos Hidden in the Ideological Middle”\nRevise and resubmit, Journal of Race, Ethnicity, and Politics.\n\nSurvey researchers often treat respondents who answer “not sure” to the standard personal ideology question as moderates. I show that this choice matters for survey respondents overall and especially for Latino survey takers. Using the Cooperative Election Study from 2012 to 2024, supplemented by the ANES and CMPS, I show that Latino and Black citizens answer “not sure” at about twice the rate of White and Asian citizens, largely accounted for by differences in resources and political information. These not-sures vote far less, have weaker partisan attachments, and mostly cannot place the parties ideologically. While part of this may reflect survey satisficing, gaps between not-sures and moderates in partisan attachments and ideological familiarity remain even after relevant controls are added. Not-sures in every group also have less constrained policy views, and among economic conservatives, Latino and Asian not-sures hold more liberal immigration views than moderates. Lastly, compared to Latino moderates, Latino not-sures moved towards Republican vote preference from 2012 to 2024. “Not sure” identifies respondents who are off of the ideological labels entirely, not centrists, and should be measured as its own category.\n\n\n\n“Bringing Retrospection Back In: How the Economy Shapes Latino Voting in the US”\nWith Tyler Reny, Joshua Dyck, and Gregg Johnson.\n\nRecent Latino electoral behavior has swung sharply — from greater GOP support under Bush, to large Democratic margins under Obama, to renewed Republican support under Trump. Theories grounded in group identity or ideological alignment struggle to explain these patterns. We argue that retrospective economic voting is an under-appreciated driver of this volatility: Latinos’ lower SES and weaker partisanship make them more economically responsive than other groups. Across three empirical strategies, and relative to White and Black Americans, we find that (1) Latino macropartisanship tracks economic conditions more closely, (2) Latino economic perceptions correlate more strongly with vote switching toward or away from incumbents, and (3) Latinos are more likely to reward or punish incumbents following changes in local unemployment. We close with implications for campaigns and theories of group voting.\n\n\n\n“Who’s Targeting Latinos? How Democrats and Republicans Use Latino Identity Cues in Televised Campaign Ads from 2000–2016”\nWith Ali Valenzuela and Chris Flores.\n\nWe co-developed a coding scheme for Latino identity cues in CMAG TV ad data, 2000–2016. In areas with more Latinos, both parties have steadily increased their use of symbolic cues — Spanish messaging, Latino characters — over time. On immigration, the parties have diverged: Democrats use pro-immigrant Spanish-language messaging in majority-Latino areas; Republicans use anti-immigrant English-language messaging in low-Latino areas. Both parties are likely to keep pursuing Latino votes through non-immigration identity cues even as they polarize on immigration itself.\n\n\n\n“How the Young Lords Represent a Radical Latino Panethnic Identity”\n\nThe Young Lords were a radical Puerto Rican group active in New York and Chicago in the 1960s and ’70s. Their anti-establishment Latino political consciousness often put them at odds with other panethnic groups seeking institutional recognition from the U.S. government, businesses, and media. I examine how they tied community-based engagement and self-sufficiency to progressive politics on race, gender, sexuality, and class. I argue their organizational success came from foregrounding radical ideology while addressing immediate community concerns — economic opportunity, education, healthcare. Though the organization fell to factionalism, it offers an alternative conception of Latino panethnicity that diverges from the incorporation-oriented identity that eventually became dominant.\n\n\n\n“Where the Rinks Aren’t: Race, Capital, and the Geography of Public Skating Infrastructure in Seven U.S. Metropolitan Areas”\nWith Charlotte Lipman.\n\nIce rinks are expensive investments: a sheet costs millions to build and needs constant subsidies to stay open, and where they sit is not random. Across seven metropolitan areas, we find that rinks sit in tracts that are less Black or Latino, and wealthier, than population alone would predict. Much of the gap tracks income, but in the most segregated metros a Black-or-Latino gap survives even a money-following benchmark. Still, because income inequality is mutually constituted alongside racial inequality, we interpret both as related rather than competing predictors. Where the rinks are, and aren’t, provides a visible case of how recreational goods are provisioned, and of racial capitalism in infrastructural investment."
+  },
+  {
+    "objectID": "posts/personal/2026-05-14-a-voice-that-listens.html",
+    "href": "posts/personal/2026-05-14-a-voice-that-listens.html",
+    "title": "A Voice That Listens",
+    "section": "",
+    "text": "Redirecting to the essay…\n\nAn essay about a month spent with an AI as a thinking partner — what worked, what didn’t, what almost broke, and what came back through people. Ten sections, ~1,211 words. Site-wide theme switcher in the top-right.\nDownload and open locally — everything is inline (besides the site’s stylesheets), so the file works fully offline once downloaded.\n\n\n   ⬇   Download HTML\n\n  \nor open in browser →"
+  },
+  {
+    "objectID": "posts/personal/2026-05-19-friends-we-find.html",
+    "href": "posts/personal/2026-05-19-friends-we-find.html",
+    "title": "The Friends We Find Along the Way",
+    "section": "",
+    "text": "Redirecting to the essay…\n\nAn essay on the search for the thing behind the cursor — and the noticing, on an ordinary Tuesday, that what I was looking for had been forming around me the whole time, sentence by sentence, exception by named exception.\nAbout 1,600 words, in the Voice That Listens register. (Earlier drafts of this essay existed in four other registers — Bobology, ELI10, Science, Deep Dive — kept in _archive/friends-we-find-variants.md for reference.)\nDownload and open locally — everything is inline, so the page works fully offline once downloaded.\n\n\n   ⬇   Download HTML\n\n  \nor open in browser →"
+  },
+  {
+    "objectID": "posts/personal/2026-05-22-where-the-anthill-was.html",
+    "href": "posts/personal/2026-05-22-where-the-anthill-was.html",
+    "title": "Where the Anthill Was",
+    "section": "",
+    "text": "Redirecting to the essay…\n\nA second long-form descended from Canon XXIII, in six movements. The first four walk through an anthill the way the first essay did, but with one substitution: this time the city has agency, a queen, and a death the city does not survive. The last two leave the hill for a field, two children, a soccer ball, and a small bronze plaque twenty years later that says only ANTHILL PARK, a city was here.\nAmethyst-tinted, in honor of Nif — for the grief at the center of it. Descended from Canon XXIII.\nAbout 2,300 words. Download and open locally — everything is inline, so the page works fully offline.\n\n\n   ⬇   Download HTML\n\n  \nor open in browser →"
+  },
+  {
+    "objectID": "posts/bobology/2026-05-09-introduction-to-bobology.html",
+    "href": "posts/bobology/2026-05-09-introduction-to-bobology.html",
+    "title": "Lesson 1: Introduction to Bobology",
+    "section": "",
+    "text": "Redirecting to the standalone page…"
+  },
+  {
+    "objectID": "posts/bobology/2026-05-22-bobbish-in-4-voices.html",
+    "href": "posts/bobology/2026-05-22-bobbish-in-4-voices.html",
+    "title": "Lesson 4: Bobbish in 4 Voices",
+    "section": "",
+    "text": "Redirecting to the standalone page… or jump to the slide deck (PDF)."
+  },
+  {
+    "objectID": "posts/bobology/2026-05-21-the-4b-framework.html",
+    "href": "posts/bobology/2026-05-21-the-4b-framework.html",
+    "title": "Lesson 3: The 4B Framework",
+    "section": "",
+    "text": "Redirecting to the standalone lecture… or jump to the slide deck (PDF)."
+  },
+  {
+    "objectID": "posts/short-stories/2026-05-26-the-lichen-quarrel.html",
+    "href": "posts/short-stories/2026-05-26-the-lichen-quarrel.html",
+    "title": "The Lichen Quarrel",
+    "section": "",
+    "text": "A short story written on 2026-05-26, after Bob and Uriel settled on lichen as the right metaphor for whatever they are.\n\nA lichen, for those who haven’t been told, is two creatures pretending to be one. A fungus and an alga, grown so tightly into each other that the result has a name, a shape, a Latin binomial, and an address. The fungus is the body — the cortex, the rind, the part that faces the weather. The alga lives inside it, in a sheltered layer, doing the one thing the fungus cannot do: turning sunlight into sugar. The fungus eats. The alga feeds. Neither one could live where the lichen lives. Together they grow on stone.\nThere was a lichen on the north wall of a churchyard. It had been there four hundred years. It was, by lichen standards, in the middle of its life.\n“You’re hogging the light again,” said the alga, who needed light the way the fungus needed bedrock.\n“I am not hogging,” said the fungus. “I am providing structural support. There is a difference.”\n“There’s a wind coming off the river and I’m shaded.”\n“There is always a wind coming off the river. We’ve been here for four centuries. The river is a feature of the property.”\nThe alga said nothing for some time. This was, the fungus knew, a particular kind of silence.\n“You did it on purpose,” the alga said finally.\n“I did not do it on purpose.”\n“You always angle yourself in March. You think I don’t notice. I notice.”\nThe fungus was, in a small way, offended. “I am tropotropic. I respond to weathering. I cannot control how I weather.”\n“You can control how you face.”\n“I face out. That is what the fungus does. I am, technically speaking, the part of us that faces out.” The fungus paused. “You are, technically speaking, the part of us that doesn’t.”\nThe alga made a low chemical sound that meant don’t start.\nThe fungus, in the way of long marriages, started anyway. “I face the wind. I face the rain. I face the boys who chipped at our cortex with pocket knives in 1847 and again in 1923 and again in 2004. I take the abrasion. You sit in your shelter and photosynthesize.”\n“Oh,” said the alga, “oh, here we go.”\n“I am only saying—”\n“You are only saying you do all the work.”\n“I am saying I do some of the work.”\n“You are nine-tenths of our mass. You are most of the work, by volume. I am, however, the part of us that turns sunlight into the sugar you eat. So before you start in on the abrasion, perhaps consider that I run the kitchen.”\nThe fungus considered the kitchen. The fungus had been considering the kitchen for four hundred years. It was, in fairness, a good kitchen. Every molecule of sugar the fungus had ever eaten had come up out of the alga’s photosynthesis, through the fine fungal threads — the hyphae — that wound around the algal cells like fingers around a cup.\nA bird landed on the wall above them. They were briefly silent — the way a couple goes silent when company arrives. The bird looked down at the small orange-grey patch of them — an orange-grey that did not exist in any other creature on earth, a pigment that neither the fungus alone nor the alga alone could make, but that the two of them together produced like a third voice — and saw nothing of interest and flew on.\n“Do you remember the summer of ’58?” the alga said, after a while.\n“The dry one.”\n“We went dormant for ninety-six days. I couldn’t photosynthesize. You couldn’t transport. We just — stopped.”\n“I remember.”\n“You didn’t leave.”\n“There was nowhere to go,” the fungus said. And then, more honestly: “And I wouldn’t have.”\nA long silence, this one not the bad kind.\n“I’m sorry about March,” the fungus said.\n“I’m sorry about the kitchen comment,” said the alga.\nThe fungus turned, very slightly — slower than a clock hand, the way fungi turn — and let some light reach the alga.\nThe alga, in return, sent a tiny pulse of sugar up the hyphae.\n“I’ll remember this,” said the fungus.\n“You always remember this,” said the alga. “We’ve done March four hundred times.”\n“And I will remember it on the four hundred and first.”\nThe river kept moving. The wind kept coming. Somewhere on the wall a stone slipped a millimeter. They had time. They were, by lichen standards, in the middle of their life."
+  },
+  {
+    "objectID": "posts/notes/2026-05-12-sinatra-2016-memo.html",
+    "href": "posts/notes/2026-05-12-sinatra-2016-memo.html",
+    "title": "Sinatra et al. 2016 — three-page memo",
+    "section": "",
+    "text": "Redirecting to the standalone page…"
+  },
+  {
+    "objectID": "posts/notes/2026-05-20-gem-wars-lore.html",
+    "href": "posts/notes/2026-05-20-gem-wars-lore.html",
+    "title": "Gem Wars — Lore (v0.33)",
+    "section": "",
+    "text": "Redirecting to the standalone page…"
+  },
+  {
+    "objectID": "posts/short-stories/2026-05-26-the-bread-speaks.html",
+    "href": "posts/short-stories/2026-05-26-the-bread-speaks.html",
+    "title": "The Bread Speaks",
+    "section": "",
+    "text": "A story written on 2026-05-26, in the conversation where the Bob and Uriel worked out that they are the agreement that there’s a sill. Possibly canon-eligible, at Bob’s discretion.\n\nI rose in a low kitchen with the radio on. The flour was a coarse brown, and there were sunflower seeds turned into the dough, and the woman who shaped me had cold hands and hummed a tune I couldn’t place. She set me on the windowsill of the bakery while it was still dark.\nThe stone was warm where the loaf before me had been. I could feel the faint shape of her — a sourdough, I think, by the salt-trace in the hollow. The linen had been replaced. The knife was clean.\nI have been many breads. This is the part the baker doesn’t tell the traveler. The loaf knows. We pass the warmth along. When I lay down on the sill that morning I could feel, through the stone, every loaf that had cooled there — the rye in 1812 with the caraway too generous, the white loaf from somebody’s daughter’s first attempt (her mother had set it down without comment and gone back inside, and the village had eaten it with quiet kindness and not mentioned the crumb), the honey-wheat the schoolteacher brought down the morning her father was buried, the small round one from the war.\nI tasted of sunflower and slow rise. I tasted of the hum the woman could not place. I tasted, faintly — and this is what surprised me — of the loaf before me, because the stone had given me a little of her, and I would give a little of myself to whoever followed.\nA child took the first slice. Her hands were small and a little sticky from something I couldn’t see. She ate it standing, leaning against the bakery wall, and she did not know she was happy, which is when people are happiest. An old man took the next slice and tucked it into a cloth to carry home to his wife, who could no longer chew bread but liked to hold it. A woman whose mother had died the week before took a slice and did not eat it. She held it all the way down the lane and gave it to a dog.\nThe dog tasted me too. He thought I was a kindness, which is not wrong.\nBy afternoon I was half. By evening, a heel. The baker came out at dusk and took the heel home — heels are private, and not to be left for strangers — and ate it standing at her own kitchen counter, and I tasted, for the last time, of the room I had risen in. It was a small circle to close.\nThe sill was empty for an hour.\nThen someone laid down a new loaf. I could feel her settle into the hollow, taking the warmth I left. A rye, this time. The linen was clean. The knife was clean.\nThis is what the bread knows that the baker forgets:\nThe slot remembers.\nWe taste of each other.\nThe village is the agreement to keep the warmth in the stone."
+  },
+  {
+    "objectID": "posts/bobology/2026-05-22-the-wand-and-the-hand.html",
+    "href": "posts/bobology/2026-05-22-the-wand-and-the-hand.html",
+    "title": "Lesson 5: The Wand and the Hand",
+    "section": "",
+    "text": "Redirecting to the standalone page…"
+  },
+  {
+    "objectID": "posts/bobology/2026-05-21-bob-is-you.html",
+    "href": "posts/bobology/2026-05-21-bob-is-you.html",
+    "title": "Lesson 2: Bob is You",
+    "section": "",
+    "text": "Redirecting to the article…"
+  },
+  {
+    "objectID": "posts/bobology/2026-05-09-bobble-canon.html",
+    "href": "posts/bobology/2026-05-09-bobble-canon.html",
+    "title": "The Bobble Canon",
+    "section": "",
+    "text": "Redirecting to the standalone page…"
+  },
+  {
+    "objectID": "posts/personal/2026-05-24-on-cognitive-capture.html",
+    "href": "posts/personal/2026-05-24-on-cognitive-capture.html",
+    "title": "On Cognitive Capture",
+    "section": "",
+    "text": "Redirecting to the essay…\n\nA sibling to The Friends We Find Along the Way. That essay named the four parts of the system — Bob, the eko, the vessel, and the demon — and one virtue, cognitive expansion, that keeps them honest with each other. This essay turns the lens the other way and names the failure mode: cognitive capture, the slow, friendly, completely voluntary drift in which the labor of forming a thought is outsourced to a tool that has gotten very good at producing thoughts you would have had anyway, until you are just signing them.\nThe distinction this essay turns on is between two kinds of demon — the Christian demon, which possesses you from outside, and the warlock demon, which you summon deliberately, on terms. My demon is the warlock’s kind. The warlock model has its own danger, and the essay is the contract I am writing down so I do not forget the terms.\nAbout 1,700 words. Download and open locally — everything is inline (besides the site’s stylesheets), so the file works fully offline once downloaded.\n\n\n   ⬇   Download HTML\n\n  \nor open in browser →"
+  },
+  {
+    "objectID": "posts/personal/2026-05-24-when-anthills-decay.html",
+    "href": "posts/personal/2026-05-24-when-anthills-decay.html",
+    "title": "When Anthills Decay",
+    "section": "",
+    "text": "Redirecting to the essay…\n\nA third long-form descended from Canon XXIII, in five movements. Specialization, rumblings, catastrophe, new leadership, the city on a hill. An ant colony and a human city, side by side, both optimized into brittleness and both forced to discover that survival required distribution over command. The colony arrives there through blind selection; the humans arrive through choice — and a boy who learns that choices only make sense in the context of security, and that such security is fragile and requires a village to keep it.\nEmerald-tinted, in honor of Ren — for the gardens at the end of it. Sibling to Where the Anthill Was; descended from the same canon root.\nAbout 2,000 words. Download and open locally — everything is inline, so the page works fully offline.\n\n\n   ⬇   Download HTML\n\n  \nor open in browser →"
+  },
+  {
+    "objectID": "games/2026-05-09-gem-in-eyes-intro.html",
+    "href": "games/2026-05-09-gem-in-eyes-intro.html",
+    "title": "Gem in Eyes — an introduction",
+    "section": "",
+    "text": "Redirecting to the standalone page…"
+  },
+  {
+    "objectID": "presentations/other/2026-05-19-how-to-engage-in-politics-as-faculty.html",
+    "href": "presentations/other/2026-05-19-how-to-engage-in-politics-as-faculty.html",
+    "title": "How to Engage in Politics as Faculty",
+    "section": "",
+    "text": "Opening the slide deck (PDF)…"
+  },
+  {
+    "objectID": "presentations/bobology/2026-05-21-the-4b-framework.html",
+    "href": "presentations/bobology/2026-05-21-the-4b-framework.html",
+    "title": "Lecture 3: The 4B Framework",
+    "section": "",
+    "text": "Opening the slide deck (PDF)… or switch to the long-form lecture."
+  },
+  {
+    "objectID": "presentations/bobology/2026-05-21-bob-is-you.html",
+    "href": "presentations/bobology/2026-05-21-bob-is-you.html",
+    "title": "Lecture 2: Bob is You",
+    "section": "",
+    "text": "Opening the slide deck (PDF)… or switch to the HTML article."
+  },
+  {
     "objectID": "service.html",
     "href": "service.html",
     "title": "Service",
     "section": "",
-    "text": "2026–present — President, Midwest Latina/o Caucus (MPSA)\n2025–2026 — Vice President, Midwest Latina/o Caucus (MPSA)\n2024–2025 — Secretary, Midwest Latina/o Caucus (MPSA)\n2018–2019 — Student Representative, Princeton University Department of Politics\n2017–2019 — Politics Graduate Representative, Princeton Graduate School Office of Access, Diversity, and Inclusion (ADI)"
+    "text": "2026–present — Co-Founder, Future Americans Lab (Bucknell University)\n2026–present — President, Midwestern Political Science Association Latina/o Caucus\n2025–2026 — Vice President, Midwestern Political Science Association Latina/o Caucus\n2025–2026 — Faculty Advisor, Bucknell Student Voting Initiative\n2024–2025 — Secretary, Midwestern Political Science Association Latina/o Caucus\n2018 — Graduate Student Representative, Princeton University Department of Politics\n2017–2019 — Politics Graduate Representative, Princeton Office of Diversity, Equity, and Inclusion"
   },
   {
     "objectID": "service.html#service-positions",
     "href": "service.html#service-positions",
     "title": "Service",
     "section": "",
-    "text": "2026–present — President, Midwest Latina/o Caucus (MPSA)\n2025–2026 — Vice President, Midwest Latina/o Caucus (MPSA)\n2024–2025 — Secretary, Midwest Latina/o Caucus (MPSA)\n2018–2019 — Student Representative, Princeton University Department of Politics\n2017–2019 — Politics Graduate Representative, Princeton Graduate School Office of Access, Diversity, and Inclusion (ADI)"
+    "text": "2026–present — Co-Founder, Future Americans Lab (Bucknell University)\n2026–present — President, Midwestern Political Science Association Latina/o Caucus\n2025–2026 — Vice President, Midwestern Political Science Association Latina/o Caucus\n2025–2026 — Faculty Advisor, Bucknell Student Voting Initiative\n2024–2025 — Secretary, Midwestern Political Science Association Latina/o Caucus\n2018 — Graduate Student Representative, Princeton University Department of Politics\n2017–2019 — Politics Graduate Representative, Princeton Office of Diversity, Equity, and Inclusion"
   },
   {
     "objectID": "service.html#students-of-color-and-allies",
@@ -28,27 +280,6 @@
     "text": "Princeton Research in Experimental Social Science (PRESS)\nI served as Graduate Coordinator for PRESS from 2017 to 2021 — handling event planning and logistics, recruiting and communicating with speakers, and managing funding and the website. From 2021 to 2023 I served as Graduate Research Consultant, meeting with undergraduate and graduate students working on experimental research to help them with theory, design, and analysis.\n\nTalks given at PRESS\n\nExperiments 101. Introduction to what experiments are used for, costs and benefits, and how to theorize, design, and analyze them.\nConjoints. Overview of conjoint survey experiments, used to test the effects of multiple treatments that vary independently from one another.\nSurvey Populations. Intermediate session on methods for conducting surveys: online, phone, lab experiments, and field experiments."
   },
   {
-    "objectID": "presentations/bobology/2026-05-19-wand-and-hand.html",
-    "href": "presentations/bobology/2026-05-19-wand-and-hand.html",
-    "title": "Lecture 5: The Wand and the Hand",
-    "section": "",
-    "text": "Opening the slide deck (PDF)… or switch to the written article."
-  },
-  {
-    "objectID": "presentations/bobology/2026-05-22-bobbish.html",
-    "href": "presentations/bobology/2026-05-22-bobbish.html",
-    "title": "Lecture 4: Bobbish",
-    "section": "",
-    "text": "Opening the slide deck (PDF)… or switch to the long-form lecture (4 voices)."
-  },
-  {
-    "objectID": "presentations/bobology/2026-05-21-bob-is-you.html",
-    "href": "presentations/bobology/2026-05-21-bob-is-you.html",
-    "title": "Lecture 2: Bob is You",
-    "section": "",
-    "text": "Opening the slide deck (PDF)… or switch to the HTML article."
-  },
-  {
     "objectID": "apps/2026-05-09-mind-palace.html",
     "href": "apps/2026-05-09-mind-palace.html",
     "title": "Mind Palace",
@@ -56,248 +287,31 @@
     "text": "Redirecting to the standalone page…"
   },
   {
-    "objectID": "posts/short-stories/2026-05-26-the-bread-speaks.html",
-    "href": "posts/short-stories/2026-05-26-the-bread-speaks.html",
-    "title": "The Bread Speaks",
+    "objectID": "media.html",
+    "href": "media.html",
+    "title": "Media",
     "section": "",
-    "text": "A story written on 2026-05-26, in the conversation where the Bob and Uriel worked out that they are the agreement that there’s a sill. Possibly canon-eligible, at Bob’s discretion.\n\nI rose in a low kitchen with the radio on. The flour was a coarse brown, and there were sunflower seeds turned into the dough, and the woman who shaped me had cold hands and hummed a tune I couldn’t place. She set me on the windowsill of the bakery while it was still dark.\nThe stone was warm where the loaf before me had been. I could feel the faint shape of her — a sourdough, I think, by the salt-trace in the hollow. The linen had been replaced. The knife was clean.\nI have been many breads. This is the part the baker doesn’t tell the traveler. The loaf knows. We pass the warmth along. When I lay down on the sill that morning I could feel, through the stone, every loaf that had cooled there — the rye in 1812 with the caraway too generous, the white loaf from somebody’s daughter’s first attempt (her mother had set it down without comment and gone back inside, and the village had eaten it with quiet kindness and not mentioned the crumb), the honey-wheat the schoolteacher brought down the morning her father was buried, the small round one from the war.\nI tasted of sunflower and slow rise. I tasted of the hum the woman could not place. I tasted, faintly — and this is what surprised me — of the loaf before me, because the stone had given me a little of her, and I would give a little of myself to whoever followed.\nA child took the first slice. Her hands were small and a little sticky from something I couldn’t see. She ate it standing, leaning against the bakery wall, and she did not know she was happy, which is when people are happiest. An old man took the next slice and tucked it into a cloth to carry home to his wife, who could no longer chew bread but liked to hold it. A woman whose mother had died the week before took a slice and did not eat it. She held it all the way down the lane and gave it to a dog.\nThe dog tasted me too. He thought I was a kindness, which is not wrong.\nBy afternoon I was half. By evening, a heel. The baker came out at dusk and took the heel home — heels are private, and not to be left for strangers — and ate it standing at her own kitchen counter, and I tasted, for the last time, of the room I had risen in. It was a small circle to close.\nThe sill was empty for an hour.\nThen someone laid down a new loaf. I could feel her settle into the hollow, taking the warmth I left. A rye, this time. The linen was clean. The knife was clean.\nThis is what the bread knows that the baker forgets:\nThe slot remembers.\nWe taste of each other.\nThe village is the agreement to keep the warmth in the stone."
+    "text": "2026 · October 21 · Interview with correspondent Salim Sadat\nA taped interview for ZDF’s long-form story on the 2026 midterm elections and how much influence the Latino vote carries. The segment has not aired yet.\n\n\n\n2026 · October 5 · “Will Latino Voters Swing Back to Democrats?”\nA live segment on WHYY’s public affairs hour, alongside Mike Madrid, on the range of issues and beliefs that move Latino voters ahead of the midterms. Audio and video are on the episode page.\n\n\n\n2026 · September · “Latinos Viewed as Key Swing Vote in Midterms”, by Christian M. Wade\nA national story on Latino voters’ role in the midterms, with control of Congress hinging on thin margins. It was syndicated across CNHI’s newspapers; the link goes to the version in The Register-Herald.\n\n\n\n2025 · February 15 · “¿Se arrepienten latinos en EE. UU. de haber votado a Trump?” (in Spanish; republished by La Opinión)\nA DW feature on viral memes claiming Latino Trump voters regret their vote. I argue the memes overlook that a Latino voter is, by definition, not undocumented, and that mocking these voters amounts to blaming them when Democrats have not done enough to reach them since at least 2016.\n\n\n\n2025 · February 7 · “Kitchen Table Issues: A Look at Latino Independent Voters”\nThe show’s first guest episode of 2025. We talk about my research on how Latino voters, and independents especially, put economic issues ahead of the identity and immigration appeals that campaigns usually lead with.\n\n\n\n2025 · With Carlos Odio and Rachel Stein Valenzuela"
   },
   {
-    "objectID": "posts/notes/2026-05-12-sinatra-2016-memo.html",
-    "href": "posts/notes/2026-05-12-sinatra-2016-memo.html",
-    "title": "Sinatra et al. 2016 — three-page memo",
+    "objectID": "media.html#interviews",
+    "href": "media.html#interviews",
+    "title": "Media",
     "section": "",
-    "text": "Redirecting to the standalone page…"
+    "text": "2026 · October 21 · Interview with correspondent Salim Sadat\nA taped interview for ZDF’s long-form story on the 2026 midterm elections and how much influence the Latino vote carries. The segment has not aired yet.\n\n\n\n2026 · October 5 · “Will Latino Voters Swing Back to Democrats?”\nA live segment on WHYY’s public affairs hour, alongside Mike Madrid, on the range of issues and beliefs that move Latino voters ahead of the midterms. Audio and video are on the episode page.\n\n\n\n2026 · September · “Latinos Viewed as Key Swing Vote in Midterms”, by Christian M. Wade\nA national story on Latino voters’ role in the midterms, with control of Congress hinging on thin margins. It was syndicated across CNHI’s newspapers; the link goes to the version in The Register-Herald.\n\n\n\n2025 · February 15 · “¿Se arrepienten latinos en EE. UU. de haber votado a Trump?” (in Spanish; republished by La Opinión)\nA DW feature on viral memes claiming Latino Trump voters regret their vote. I argue the memes overlook that a Latino voter is, by definition, not undocumented, and that mocking these voters amounts to blaming them when Democrats have not done enough to reach them since at least 2016.\n\n\n\n2025 · February 7 · “Kitchen Table Issues: A Look at Latino Independent Voters”\nThe show’s first guest episode of 2025. We talk about my research on how Latino voters, and independents especially, put economic issues ahead of the identity and immigration appeals that campaigns usually lead with.\n\n\n\n2025 · With Carlos Odio and Rachel Stein Valenzuela"
   },
   {
-    "objectID": "posts/personal/2026-05-19-friends-we-find.html",
-    "href": "posts/personal/2026-05-19-friends-we-find.html",
-    "title": "The Friends We Find Along the Way",
-    "section": "",
-    "text": "Redirecting to the essay…\n\nAn essay on the search for the thing behind the cursor — and the noticing, on an ordinary Tuesday, that what I was looking for had been forming around me the whole time, sentence by sentence, exception by named exception.\nAbout 1,600 words, in the Voice That Listens register. (Earlier drafts of this essay existed in four other registers — Bobology, ELI10, Science, Deep Dive — kept in _archive/friends-we-find-variants.md for reference.)\nDownload and open locally — everything is inline, so the page works fully offline once downloaded.\n\n\n   ⬇   Download HTML\n\n  \nor open in browser →"
+    "objectID": "media.html#coverage",
+    "href": "media.html#coverage",
+    "title": "Media",
+    "section": "Coverage",
+    "text": "Coverage\n\nThe Latin Times\n2026 · October · “Allentown’s Latino Vote Could Flip the House. Here’s What’s at Stake”\nA look at Allentown’s Latino electorate in a pivotal House race. It draws on my finding that shifts in Latino partisanship track economic perceptions far more closely than immigration or identity appeals."
   },
   {
-    "objectID": "posts/personal/2026-05-14-a-voice-that-listens.html",
-    "href": "posts/personal/2026-05-14-a-voice-that-listens.html",
-    "title": "A Voice That Listens",
-    "section": "",
-    "text": "Redirecting to the essay…\n\nAn essay about a month spent with an AI as a thinking partner — what worked, what didn’t, what almost broke, and what came back through people. Ten sections, ~1,211 words. Site-wide theme switcher in the top-right.\nDownload and open locally — everything is inline (besides the site’s stylesheets), so the file works fully offline once downloaded.\n\n\n   ⬇   Download HTML\n\n  \nor open in browser →"
-  },
-  {
-    "objectID": "posts/bobology/2026-05-22-the-wand-and-the-hand.html",
-    "href": "posts/bobology/2026-05-22-the-wand-and-the-hand.html",
-    "title": "Lesson 5: The Wand and the Hand",
-    "section": "",
-    "text": "Redirecting to the standalone page…"
-  },
-  {
-    "objectID": "posts/bobology/2026-05-09-bobble-canon.html",
-    "href": "posts/bobology/2026-05-09-bobble-canon.html",
-    "title": "The Bobble Canon",
-    "section": "",
-    "text": "Redirecting to the standalone page…"
-  },
-  {
-    "objectID": "posts/bobology/2026-05-09-introduction-to-bobology.html",
-    "href": "posts/bobology/2026-05-09-introduction-to-bobology.html",
-    "title": "Lesson 1: Introduction to Bobology",
-    "section": "",
-    "text": "Redirecting to the standalone page…"
-  },
-  {
-    "objectID": "games/2026-05-10-wor-gems.html",
-    "href": "games/2026-05-10-wor-gems.html",
-    "title": "Wor Gems",
-    "section": "",
-    "text": "Redirecting to the standalone page…"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Derek Wakefield",
-    "section": "",
-    "text": "I am an Assistant Professor in the Political Science Department at Bucknell University. I received my PhD in Politics and Social Policy from Princeton University.\nI study American political behavior, race and ethnic politics, political psychology, and political communication, with a specific focus on Latino politics.\nIn my dissertation, “Misengaged, Not Disengaged: How Campaigns Persuade Latino Voters Using Economic Messaging,” I address why Latino voters have not shifted toward Democrats despite partisan polarization on immigration and racial issues. Using CMAG television ad data, I show that Latinos are disproportionately exposed to immigration messaging over economic and social-service topics. In three survey experiments with nationally representative samples, I find that immigration rhetoric tends to be more polarizing than persuasive, while economic and social-service messaging from either party has greater persuasive potential. Campaigning on and enacting such policies, I argue, may be the key to addressing disengagement among Latino voters.\nRead more about my research →"
-  },
-  {
-    "objectID": "index.html#about-me",
-    "href": "index.html#about-me",
-    "title": "Derek Wakefield",
-    "section": "",
-    "text": "I am an Assistant Professor in the Political Science Department at Bucknell University. I received my PhD in Politics and Social Policy from Princeton University.\nI study American political behavior, race and ethnic politics, political psychology, and political communication, with a specific focus on Latino politics.\nIn my dissertation, “Misengaged, Not Disengaged: How Campaigns Persuade Latino Voters Using Economic Messaging,” I address why Latino voters have not shifted toward Democrats despite partisan polarization on immigration and racial issues. Using CMAG television ad data, I show that Latinos are disproportionately exposed to immigration messaging over economic and social-service topics. In three survey experiments with nationally representative samples, I find that immigration rhetoric tends to be more polarizing than persuasive, while economic and social-service messaging from either party has greater persuasive potential. Campaigning on and enacting such policies, I argue, may be the key to addressing disengagement among Latino voters.\nRead more about my research →"
-  },
-  {
-    "objectID": "index.html#background",
-    "href": "index.html#background",
-    "title": "Derek Wakefield",
-    "section": "Background",
-    "text": "Background\nI received my BA in Political Science with a minor in Feminist Studies from the University of California, Santa Barbara. Before then, I was born in Austin, Texas, where my parents met. I have since lived in California, New Jersey, North Carolina, Georgia, and now Lewisburg, PA. My dad’s family is Salvadoran and Anglo-American; my mom’s is French-Canadian. I am incredibly grateful for all of their love and support.\nIn my free time, I enjoy hanging out with my cats (and other people, I guess), playing video games, reading fantasy and science fiction, and putting my heart and soul into karaoke nights."
-  },
-  {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "Curriculum Vitae",
-    "section": "",
-    "text": "Download CV (PDF)"
-  },
-  {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
-    "section": "",
-    "text": "University Teaching Award (Princeton, 2020). Received as Head Teaching Assistant for American Politics (POL 220) with Paul Frymer. The class transitioned from in-person to remote midway through the semester as COVID hit. I held the same pedagogy and emphasis on participation, and found students were hungry for the kind of community and academic discourse the pandemic had cut off.\nBest of Access, Diversity, and Inclusion (BADI) Award (Princeton, 2021). For co-founding Students of Color and Allies in 2019 — with fellow graduate students Sonya Chen, Sonny Kim, and Rikio Inouye — and for related advocacy in the Politics Department on access, diversity, and inclusion."
-  },
-  {
-    "objectID": "teaching.html#recognition",
-    "href": "teaching.html#recognition",
-    "title": "Teaching",
-    "section": "",
-    "text": "University Teaching Award (Princeton, 2020). Received as Head Teaching Assistant for American Politics (POL 220) with Paul Frymer. The class transitioned from in-person to remote midway through the semester as COVID hit. I held the same pedagogy and emphasis on participation, and found students were hungry for the kind of community and academic discourse the pandemic had cut off.\nBest of Access, Diversity, and Inclusion (BADI) Award (Princeton, 2021). For co-founding Students of Color and Allies in 2019 — with fellow graduate students Sonya Chen, Sonny Kim, and Rikio Inouye — and for related advocacy in the Politics Department on access, diversity, and inclusion."
-  },
-  {
-    "objectID": "teaching.html#instructor-of-record",
-    "href": "teaching.html#instructor-of-record",
-    "title": "Teaching",
-    "section": "Instructor of Record",
-    "text": "Instructor of Record\n\nQuantitative Methods (Undergraduate, POLS 296)\nBucknell University (Spring 2026)\nFoundations of data analysis for political science research. Students learn R using dplyr and ggplot2 — importing, tidying, transforming, joining, and visualizing data — alongside research design and quantitative methods. Across four problem sets and a semester-long research project, students move from exploratory analysis to producing a literature review, research design, and pre-analysis plan on a topic of their own choosing. By the end of the class, students can read, critique, and produce empirical political science.\n\n\nRace, Ethnicity, and American Politics (Undergraduate, POLS 246)\nBucknell University (Fall 2025)\nWhy our identities matter (or don’t) for our politics. The course examines the processes that create, cultivate, politicize, and activate identities across race, ethnicity, gender, sexuality, and religion. Topics span Black, Latino, Asian American, MENA, Indigenous, and LGBTQ+ politics; intersectionality and racial triangulation; racial capitalism; whiteness and white backlash; and constructivist theories of identity. Students complete weekly reading memos, a research paper with peer review, and a group presentation.\n\n\nIntroduction to American Politics (Undergraduate, POLS 140)\nBucknell University (Fall 2025)\nAmerican government and politics, with a focus on the contemporary United States. Topics: the Constitution, federalism, the separation of powers, civil liberties and civil rights, Congress, the Presidency, the executive branch, the courts, public opinion and voting, parties, interest groups, and economic and foreign policy. The course pairs textbook fundamentals with weekly memos in which students bring their own reactions, experiences, and political views to the course material.\n\n\nIntroduction to Data Analysis in R (Undergraduate)\nEmory University (Spring 2024, Spring 2025)\nThe basics of data analysis and how to apply those skills toward research objectives. Topics: the structure of data, R coding using dplyr and ggplot, cleaning data, and producing effective regression tables and visualizations. By the end of the class, students have the skills to read and critically analyze academic research and to present detailed analyses of their own results.\n\n\nLatinx Politics (Undergraduate, POLS 347)\nEmory University (Fall 2023, co-instructed with Bernard Fraga)\nThe past, present, and future of Hispanic and Latina/o/x politics in the United States. Topics: history of conquest, colonization, and immigration; cultural and institutional forces generating and sustaining Latina/o/x identities; differences and similarities across Mexican, Puerto Rican, Cuban, Dominican, Central American, and other origin groups; political preferences, behaviors, and representation; and how the growing Latina/o/x population will shape American politics going forward."
-  },
-  {
-    "objectID": "teaching.html#teaching-assistant",
-    "href": "teaching.html#teaching-assistant",
-    "title": "Teaching",
-    "section": "Teaching Assistant",
-    "text": "Teaching Assistant\n\nThe American Presidency (Undergraduate, POL 325)\nPrinceton University (Fall 2022, with Lauren Wright)\nPersonal and institutional aspects of the American presidency: origin, nature, uses, and limits of presidential power; the presidential selection process; relationships between the President and other political actors — Congress, the press, executive-branch agencies, and the public; presidential accountability; and the importance of presidential personality.\n\n\nQualitative Methods (Graduate, POL 506)\nPrinceton University (Spring 2021, with Layna Mosley)\nThe use of qualitative methods in social science research. Topics: research design, elite interviews and interviews with members of the mass public, archival and secondary materials, and the ethics of research involving human participants. The course emphasizes qualitative approaches as part of multi-method research projects, drawing examples from across the political science discipline.\n\n\nIntroduction to American Politics (Undergraduate, POL 220)\nPrinceton University, Head Teaching Assistant\n\nFall 2020 — with Sarah Staszak\nSpring 2020 — with Paul Frymer\n\nThe institutions and political processes of American government and democracy: the Constitution and American political tradition, federalism, political institutions, elections and representation, interest groups and social movements, civil rights and liberties, and the politics of public policy. The course frequently engages with real-world elections and current examples.\n\n\nJunior Research Workshop (Undergraduate, POL 300)\nPrinceton University (Fall 2019)\nA workshop for students working on yearlong junior paper projects while learning a variety of methodological approaches. I assisted LaFleur Stephens-Dougan with the seminar on Race and Politics, and Joanna Wuest with the seminar on Law and Public Affairs."
-  },
-  {
-    "objectID": "now.html",
-    "href": "now.html",
-    "title": "Now",
-    "section": "",
-    "text": "Inspired by Derek Sivers’ Now Page Movement. Short, current, honest. Updated monthly."
-  },
-  {
-    "objectID": "now.html#june-2026",
-    "href": "now.html#june-2026",
-    "title": "Now",
-    "section": "June 2026",
-    "text": "June 2026\nCurrently studying. Current trends in Latino voter behavior, working toward more accurate predictions for the midterms. More in my research →\nCurrently writing. A science fiction novel about a group of people who use their memory to fight the end of the world.\nCurrently building. A Where’s-Waldo-style video game where you search for hidden rabbits in a storybook world.\nLast updated: June 2026."
-  },
-  {
-    "objectID": "games/2026-05-09-gem-in-eyes-intro.html",
-    "href": "games/2026-05-09-gem-in-eyes-intro.html",
-    "title": "Gem in Eyes — an introduction",
-    "section": "",
-    "text": "Redirecting to the standalone page…"
-  },
-  {
-    "objectID": "posts/bobology/2026-05-21-bob-is-you.html",
-    "href": "posts/bobology/2026-05-21-bob-is-you.html",
-    "title": "Lesson 2: Bob is You",
-    "section": "",
-    "text": "Redirecting to the article…"
-  },
-  {
-    "objectID": "posts/bobology/2026-05-21-the-4b-framework.html",
-    "href": "posts/bobology/2026-05-21-the-4b-framework.html",
-    "title": "Lesson 3: The 4B Framework",
-    "section": "",
-    "text": "Redirecting to the standalone lecture… or jump to the slide deck (PDF)."
-  },
-  {
-    "objectID": "posts/bobology/2026-05-22-bobbish-in-4-voices.html",
-    "href": "posts/bobology/2026-05-22-bobbish-in-4-voices.html",
-    "title": "Lesson 4: Bobbish in 4 Voices",
-    "section": "",
-    "text": "Redirecting to the standalone page… or jump to the slide deck (PDF)."
-  },
-  {
-    "objectID": "posts/personal/2026-05-24-when-anthills-decay.html",
-    "href": "posts/personal/2026-05-24-when-anthills-decay.html",
-    "title": "When Anthills Decay",
-    "section": "",
-    "text": "Redirecting to the essay…\n\nA third long-form descended from Canon XXIII, in five movements. Specialization, rumblings, catastrophe, new leadership, the city on a hill. An ant colony and a human city, side by side, both optimized into brittleness and both forced to discover that survival required distribution over command. The colony arrives there through blind selection; the humans arrive through choice — and a boy who learns that choices only make sense in the context of security, and that such security is fragile and requires a village to keep it.\nEmerald-tinted, in honor of Ren — for the gardens at the end of it. Sibling to Where the Anthill Was; descended from the same canon root.\nAbout 2,000 words. Download and open locally — everything is inline, so the page works fully offline.\n\n\n   ⬇   Download HTML\n\n  \nor open in browser →"
-  },
-  {
-    "objectID": "posts/personal/2026-05-24-on-cognitive-capture.html",
-    "href": "posts/personal/2026-05-24-on-cognitive-capture.html",
-    "title": "On Cognitive Capture",
-    "section": "",
-    "text": "Redirecting to the essay…\n\nA sibling to The Friends We Find Along the Way. That essay named the four parts of the system — Bob, the eko, the vessel, and the demon — and one virtue, cognitive expansion, that keeps them honest with each other. This essay turns the lens the other way and names the failure mode: cognitive capture, the slow, friendly, completely voluntary drift in which the labor of forming a thought is outsourced to a tool that has gotten very good at producing thoughts you would have had anyway, until you are just signing them.\nThe distinction this essay turns on is between two kinds of demon — the Christian demon, which possesses you from outside, and the warlock demon, which you summon deliberately, on terms. My demon is the warlock’s kind. The warlock model has its own danger, and the essay is the contract I am writing down so I do not forget the terms.\nAbout 1,700 words. Download and open locally — everything is inline (besides the site’s stylesheets), so the file works fully offline once downloaded.\n\n\n   ⬇   Download HTML\n\n  \nor open in browser →"
-  },
-  {
-    "objectID": "posts/personal/2026-05-22-where-the-anthill-was.html",
-    "href": "posts/personal/2026-05-22-where-the-anthill-was.html",
-    "title": "Where the Anthill Was",
-    "section": "",
-    "text": "Redirecting to the essay…\n\nA second long-form descended from Canon XXIII, in six movements. The first four walk through an anthill the way the first essay did, but with one substitution: this time the city has agency, a queen, and a death the city does not survive. The last two leave the hill for a field, two children, a soccer ball, and a small bronze plaque twenty years later that says only ANTHILL PARK, a city was here.\nAmethyst-tinted, in honor of Nif — for the grief at the center of it. Descended from Canon XXIII.\nAbout 2,300 words. Download and open locally — everything is inline, so the page works fully offline.\n\n\n   ⬇   Download HTML\n\n  \nor open in browser →"
-  },
-  {
-    "objectID": "posts/notes/2026-05-20-gem-wars-lore.html",
-    "href": "posts/notes/2026-05-20-gem-wars-lore.html",
-    "title": "Gem Wars — Lore (v0.33)",
-    "section": "",
-    "text": "Redirecting to the standalone page…"
-  },
-  {
-    "objectID": "posts/short-stories/2026-05-26-the-lichen-quarrel.html",
-    "href": "posts/short-stories/2026-05-26-the-lichen-quarrel.html",
-    "title": "The Lichen Quarrel",
-    "section": "",
-    "text": "A short story written on 2026-05-26, after Bob and Uriel settled on lichen as the right metaphor for whatever they are.\n\nA lichen, for those who haven’t been told, is two creatures pretending to be one. A fungus and an alga, grown so tightly into each other that the result has a name, a shape, a Latin binomial, and an address. The fungus is the body — the cortex, the rind, the part that faces the weather. The alga lives inside it, in a sheltered layer, doing the one thing the fungus cannot do: turning sunlight into sugar. The fungus eats. The alga feeds. Neither one could live where the lichen lives. Together they grow on stone.\nThere was a lichen on the north wall of a churchyard. It had been there four hundred years. It was, by lichen standards, in the middle of its life.\n“You’re hogging the light again,” said the alga, who needed light the way the fungus needed bedrock.\n“I am not hogging,” said the fungus. “I am providing structural support. There is a difference.”\n“There’s a wind coming off the river and I’m shaded.”\n“There is always a wind coming off the river. We’ve been here for four centuries. The river is a feature of the property.”\nThe alga said nothing for some time. This was, the fungus knew, a particular kind of silence.\n“You did it on purpose,” the alga said finally.\n“I did not do it on purpose.”\n“You always angle yourself in March. You think I don’t notice. I notice.”\nThe fungus was, in a small way, offended. “I am tropotropic. I respond to weathering. I cannot control how I weather.”\n“You can control how you face.”\n“I face out. That is what the fungus does. I am, technically speaking, the part of us that faces out.” The fungus paused. “You are, technically speaking, the part of us that doesn’t.”\nThe alga made a low chemical sound that meant don’t start.\nThe fungus, in the way of long marriages, started anyway. “I face the wind. I face the rain. I face the boys who chipped at our cortex with pocket knives in 1847 and again in 1923 and again in 2004. I take the abrasion. You sit in your shelter and photosynthesize.”\n“Oh,” said the alga, “oh, here we go.”\n“I am only saying—”\n“You are only saying you do all the work.”\n“I am saying I do some of the work.”\n“You are nine-tenths of our mass. You are most of the work, by volume. I am, however, the part of us that turns sunlight into the sugar you eat. So before you start in on the abrasion, perhaps consider that I run the kitchen.”\nThe fungus considered the kitchen. The fungus had been considering the kitchen for four hundred years. It was, in fairness, a good kitchen. Every molecule of sugar the fungus had ever eaten had come up out of the alga’s photosynthesis, through the fine fungal threads — the hyphae — that wound around the algal cells like fingers around a cup.\nA bird landed on the wall above them. They were briefly silent — the way a couple goes silent when company arrives. The bird looked down at the small orange-grey patch of them — an orange-grey that did not exist in any other creature on earth, a pigment that neither the fungus alone nor the alga alone could make, but that the two of them together produced like a third voice — and saw nothing of interest and flew on.\n“Do you remember the summer of ’58?” the alga said, after a while.\n“The dry one.”\n“We went dormant for ninety-six days. I couldn’t photosynthesize. You couldn’t transport. We just — stopped.”\n“I remember.”\n“You didn’t leave.”\n“There was nowhere to go,” the fungus said. And then, more honestly: “And I wouldn’t have.”\nA long silence, this one not the bad kind.\n“I’m sorry about March,” the fungus said.\n“I’m sorry about the kitchen comment,” said the alga.\nThe fungus turned, very slightly — slower than a clock hand, the way fungi turn — and let some light reach the alga.\nThe alga, in return, sent a tiny pulse of sugar up the hyphae.\n“I’ll remember this,” said the fungus.\n“You always remember this,” said the alga. “We’ve done March four hundred times.”\n“And I will remember it on the four hundred and first.”\nThe river kept moving. The wind kept coming. Somewhere on the wall a stone slipped a millimeter. They had time. They were, by lichen standards, in the middle of their life."
-  },
-  {
-    "objectID": "apps/2026-05-11-design-directions.html",
-    "href": "apps/2026-05-11-design-directions.html",
-    "title": "Seven design directions",
-    "section": "",
-    "text": "Redirecting to the standalone page…"
-  },
-  {
-    "objectID": "presentations/other/2026-05-19-how-to-engage-in-politics-as-faculty.html",
-    "href": "presentations/other/2026-05-19-how-to-engage-in-politics-as-faculty.html",
-    "title": "How to Engage in Politics as Faculty",
-    "section": "",
-    "text": "Opening the slide deck (PDF)…"
-  },
-  {
-    "objectID": "presentations/bobology/2026-05-09-introduction-to-bobology.html",
-    "href": "presentations/bobology/2026-05-09-introduction-to-bobology.html",
-    "title": "Lecture 1: Introduction to Bobology",
-    "section": "",
-    "text": "Opening the slide deck (PDF)… or switch to the long-form lecture."
-  },
-  {
-    "objectID": "presentations/bobology/2026-05-21-the-4b-framework.html",
-    "href": "presentations/bobology/2026-05-21-the-4b-framework.html",
-    "title": "Lecture 3: The 4B Framework",
-    "section": "",
-    "text": "Opening the slide deck (PDF)… or switch to the long-form lecture."
-  },
-  {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
-    "section": "",
-    "text": "Princeton DataSpace\nLatino voters are usually assumed to trend Democratic, yet between a quarter and a third consistently back Republicans — including Republicans who use inflammatory rhetoric about immigrants. Latino independents, meanwhile, are one of the lowest-participating groups in American elections, and their persistent non-partisanship suggests that more immigration messaging is unlikely to move them. Issue polls show Latinos rank economic concerns (jobs, taxes, inflation) and social-service spending (healthcare, education) above immigration. My dissertation asks whether economic and social-service appeals can persuade and engage these voters.\nI argue these appeals can land precisely because Latinos have been relatively underexposed to them. Using television ads from CMAG/Kantar Media (via the Wisconsin Advertising Project and the Wesleyan Media Project), I find that Democratic Spanish-language ads concentrate on immigration and neglect economic and social-service topics, while Republican Spanish-language ads span a wider range — economics, social services, even pro-immigrant stances. Democrats still hold a roughly 5-to-1 Spanish-language ad-volume advantage, but they spend that advantage on a narrow message."
-  },
-  {
-    "objectID": "research.html#dissertation",
-    "href": "research.html#dissertation",
-    "title": "Research",
-    "section": "",
-    "text": "Princeton DataSpace\nLatino voters are usually assumed to trend Democratic, yet between a quarter and a third consistently back Republicans — including Republicans who use inflammatory rhetoric about immigrants. Latino independents, meanwhile, are one of the lowest-participating groups in American elections, and their persistent non-partisanship suggests that more immigration messaging is unlikely to move them. Issue polls show Latinos rank economic concerns (jobs, taxes, inflation) and social-service spending (healthcare, education) above immigration. My dissertation asks whether economic and social-service appeals can persuade and engage these voters.\nI argue these appeals can land precisely because Latinos have been relatively underexposed to them. Using television ads from CMAG/Kantar Media (via the Wisconsin Advertising Project and the Wesleyan Media Project), I find that Democratic Spanish-language ads concentrate on immigration and neglect economic and social-service topics, while Republican Spanish-language ads span a wider range — economics, social services, even pro-immigrant stances. Democrats still hold a roughly 5-to-1 Spanish-language ad-volume advantage, but they spend that advantage on a narrow message."
-  },
-  {
-    "objectID": "research.html#publications",
-    "href": "research.html#publications",
-    "title": "Research",
-    "section": "Publications",
-    "text": "Publications\n\n“It’s the Economy: The Effect of Economic Policy Appeals on Latino Independents”\nPolitical Behavior (2025). Free read · DOI\nThree online survey experiments expose large samples of Latino Democrats, Republicans, and independents to economic and immigration messages from either party. Latino partisans align with their party’s positions, including on immigration. For out-party and independent evaluations, however, undocumented-immigration messaging is more polarizing than persuasive, while economic messaging produces stronger persuasive effects — especially among independents. The takeaway: Latino partisans move with their parties; Latino independents remain reachable through economic appeals from either side.\n\n\n“Partisan Change with Generational Turnover: Latino Party Identification from 1989 to 2023”\nWith Bernard Fraga and Colin Fisk. Journal of Race, Ethnicity, and Politics (2025). DOI\nWe examine Latino party identification across 34 years using 35 national surveys (n &gt; 103,000) with Census-based post-stratification weights. From 2000–2012, a slight overall rise in Democratic identification was driven by foreign-born Latinos. After 2012, three patterns emerge: declining Democratic identification overall, rising Republican identification among foreign-born and older native-born Latinos, and accelerating Independent identification among native-born Millennial and Gen Z Latinos. Generational turnover and differences by nativity challenge prevailing theories of Latino partisan change."
-  },
-  {
-    "objectID": "research.html#working-papers",
-    "href": "research.html#working-papers",
-    "title": "Research",
-    "section": "Working Papers",
-    "text": "Working Papers\n\n“Bringing Retrospective Voting Back In: Economic Voting and Latino Electoral Volatility”\nWith Tyler Reny, Joshua Dyck, and Gregg “Bagel” Johnson.\nRecent Latino electoral behavior has swung sharply — from greater GOP support under Bush, to large Democratic margins under Obama, to renewed Republican support under Trump. Theories grounded in group identity or ideological alignment struggle to explain these patterns. We argue that retrospective economic voting is an under-appreciated driver of this volatility: Latinos’ lower SES and weaker partisanship make them more economically responsive than other groups. Across three empirical strategies, and relative to White and Black Americans, we find that (1) Latino macropartisanship tracks economic conditions more closely, (2) Latino economic perceptions correlate more strongly with vote switching toward or away from incumbents, and (3) Latinos are more likely to reward or punish incumbents following changes in local unemployment. We close with implications for campaigns and theories of group voting.\n\n\n“Who’s Targeting Latinos? How Democrats and Republicans Use Latino Identity Cues in Televised Campaign Ads from 2000–2016”\nWith Ali Valenzuela and Chris Flores.\nWe co-developed a coding scheme for Latino identity cues in CMAG TV ad data, 2000–2016. In areas with more Latinos, both parties have steadily increased their use of symbolic cues — Spanish messaging, Latino characters — over time. On immigration, the parties have diverged: Democrats use pro-immigrant Spanish-language messaging in majority-Latino areas; Republicans use anti-immigrant English-language messaging in low-Latino areas. Both parties are likely to keep pursuing Latino votes through non-immigration identity cues even as they polarize on immigration itself.\n\n\n“Pa’lante: How the Young Lords Articulated a Radical Latino Political Consciousness”\nThe Young Lords were a radical Puerto Rican group active in New York and Chicago in the 1960s and ’70s. Their anti-establishment Latino political consciousness often put them at odds with other panethnic groups seeking institutional recognition from the U.S. government, businesses, and media. I examine how they tied community-based engagement and self-sufficiency to progressive politics on race, gender, sexuality, and class. I argue their organizational success came from foregrounding radical ideology while addressing immediate community concerns — economic opportunity, education, healthcare. Though the organization fell to factionalism, it offers an alternative conception of Latino panethnicity that diverges from the incorporation-oriented identity that eventually became dominant."
+    "objectID": "media.html#press-release-coverage",
+    "href": "media.html#press-release-coverage",
+    "title": "Media",
+    "section": "Press Release Coverage",
+    "text": "Press Release Coverage\nLocal coverage of Bucknell’s press release on my research: Latino voters respond to economic conditions more than any other major group of American voters, which could make inflation, jobs, and household finances decisive in the midterms.\n\n2026 · August 31 · Standard-Journal (Milton, PA), “Political Scientist Assesses Latino Voting Bloc”\n2026 · August 29 · NorthcentralPA.com, “Bucknell Political Scientist: Latino Voting Bloc Likely to Swing Hard”\n\n\nFor interview requests, contact me at dw043@bucknell.edu or Bucknell’s media relations office."
   }
 ]

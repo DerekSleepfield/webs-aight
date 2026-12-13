@@ -1,0 +1,319 @@
+/* classic.css: the 2023-2025 Wix look, rebuilt for Quarto (Dec 2026).
+   Cream header band, navy Poppins type, square headshot, blue Research panel. */
+
+:root {
+  --classic-cream: #fcf3e4;
+  --classic-navy: #002a6c;
+  --classic-name: #1b5a8a;
+  --classic-active: #0051d1;
+  --classic-panel: #aeceff;
+  --bs-body-color: var(--classic-navy);
+  --bs-heading-color: var(--classic-navy);
+  --bs-link-color: var(--classic-navy);
+  --bs-link-hover-color: var(--classic-active);
+}
+
+body {
+  font-family: "Poppins", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 300;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: var(--classic-navy);
+  background: #fff;
+}
+
+h1, h2, h3, h4, h5, h6, .title {
+  font-family: "Poppins", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 600;
+  color: var(--classic-navy);
+  letter-spacing: 0;
+}
+h2 { font-size: 1.9rem; margin-top: 1.6em; border-bottom: none; }
+h3 { font-size: 1.35rem; font-weight: 500; }
+strong, b { font-weight: 600; }
+
+a { color: var(--classic-navy); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--classic-active); }
+
+/* ---------- Header band: nav on top, big name underneath ---------- */
+.navbar {
+  background: var(--classic-cream) !important;
+  border-bottom: none;
+  box-shadow: none;
+  padding-top: 0.6rem;
+  padding-bottom: 1.6rem;
+}
+.navbar .navbar-container {
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.navbar .navbar-brand-container { order: 2; width: 100%; margin-top: 0.2rem; }
+.navbar .navbar-collapse { order: 1; }
+.navbar .navbar-toggler { order: 1; margin-left: auto; }
+.navbar .navbar-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 4rem;
+  line-height: 1.15;
+  color: var(--classic-name) !important;
+}
+.navbar .nav-link {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--classic-navy) !important;
+  padding-left: 1rem !important;
+  padding-right: 1rem !important;
+}
+.navbar .nav-link.active,
+.navbar .nav-link:hover { color: var(--classic-active) !important; }
+.navbar .nav-item:first-child .nav-link { padding-left: 0 !important; }
+
+@media (max-width: 767px) {
+  .navbar .navbar-title { font-size: 1.9rem; white-space: normal; overflow: visible; }
+  .navbar .navbar-brand { overflow: visible; max-width: none; }
+  .classic-about .classic-text h2, .home-page h2#background { font-size: 2.3rem; }
+  h2 { font-size: 2rem; }
+  .research-page #quarto-content main { padding: 1.25rem; }
+  .navbar .navbar-collapse { order: 3; width: 100%; }
+}
+
+/* Hide the per-page title block on pages that repeat the site name */
+.home-page #title-block-header { display: none; }
+
+/* ---------- Home: square photo left, About me right ---------- */
+.classic-about { display: flex; gap: 2.5rem; align-items: flex-start; margin-top: 2rem; }
+.classic-about .classic-photo { flex: 0 0 38%; }
+.classic-about .classic-photo img { width: 100%; height: auto; border-radius: 0; }
+.classic-about .classic-text { flex: 1; }
+.classic-about .classic-text h2 { margin-top: 0; text-align: center; font-size: 3.2rem; }
+.classic-about .lead-line { font-size: 1.3rem; font-weight: 400; }
+.classic-links { margin-top: 1rem; font-weight: 500; }
+.classic-links a { margin-right: 1.25rem; }
+.home-page h2#background { font-size: 3.2rem; }
+@media (max-width: 767px) {
+  .classic-about { flex-direction: column; }
+  .classic-about .classic-photo { flex-basis: auto; width: 70%; margin: 0 auto; }
+}
+
+/* ---------- Research: light blue panel like the old site ---------- */
+.research-page #quarto-content main {
+  background: var(--classic-panel);
+  padding: 2rem 2.5rem 2.5rem;
+  margin-top: 2rem;
+}
+.research-page #title-block-header { display: none; }
+.research-page main h2:first-of-type { margin-top: 0; }
+
+/* ---------- Footer ---------- */
+.nav-footer { background: var(--classic-cream); border-top: none; color: var(--classic-navy); }
+.nav-footer a { color: var(--classic-navy); }
+
+/* Page titles sit above section heads, as on the old site */
+#title-block-header .title { font-size: 2.8rem; font-weight: 600; margin-top: 1.5rem; }
+
+/* ===== Polish pass (Dec 11): one left edge, fluid type, better scaling ===== */
+:root {
+  --classic-width: 1040px;
+  --classic-gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --fs-name: clamp(2rem, 1.2rem + 3.6vw, 4rem);
+  --fs-section: clamp(1.9rem, 1.3rem + 2.2vw, 3rem);
+  --fs-page: clamp(1.8rem, 1.3rem + 1.8vw, 2.6rem);
+  --fs-h2: clamp(1.45rem, 1.2rem + 0.9vw, 1.9rem);
+}
+body { font-size: clamp(1rem, 0.95rem + 0.25vw, 1.15rem); }
+
+/* Shared column: nav, name and content all start at the same left edge */
+.navbar .navbar-container,
+#quarto-content.page-columns {
+  max-width: var(--classic-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--classic-gutter);
+  padding-right: var(--classic-gutter);
+}
+#quarto-content.page-columns { display: block; }
+#quarto-content main.content { max-width: none; margin: 0; padding: 0; }
+.navbar .navbar-brand-container { margin: 0 !important; padding: 0; }
+.navbar .navbar-brand { margin: 0; padding: 0; }
+.navbar .navbar-nav { margin-left: 0; padding-left: 0; }
+.navbar .nav-item:first-child .nav-link { padding-left: 0 !important; }
+.navbar .navbar-title { font-size: var(--fs-name); }
+
+/* Search icon joins the nav row, at its right end */
+.navbar #quarto-search { order: 1; margin-left: auto; }
+
+/* Readable line length on wide screens */
+main p, main li { max-width: 70ch; }
+
+/* Type scale */
+h2 { font-size: var(--fs-h2); }
+#title-block-header .title { font-size: var(--fs-page); }
+.classic-about .classic-text h2,
+.home-page h2#background { font-size: var(--fs-section); text-align: left; }
+
+/* Photo top lines up with the top of "About me:" */
+.classic-about { margin-top: 2.5rem; }
+.classic-about .classic-photo p { margin: 0; }
+.classic-about .classic-photo img { display: block; margin-top: 0.55rem; }
+.classic-about .classic-text h2 { line-height: 1.1; margin-bottom: 1rem; }
+
+/* Phones: lighter header, smaller photo beside the heading and lead line */
+@media (max-width: 767px) {
+  .navbar { padding-top: 0.35rem; padding-bottom: 0.75rem; }
+  .navbar .navbar-title { font-size: var(--fs-name); white-space: nowrap; }
+  .navbar .navbar-toggler { order: 3; margin-left: 0.5rem; }
+  .navbar #quarto-search { order: 2; }
+  .navbar .navbar-brand-container { order: 1; width: auto; flex: 1; margin-top: 0; }
+  .navbar .navbar-collapse { order: 4; }
+  .classic-about { display: block; margin-top: 1.5rem; }
+  .classic-about .classic-photo { float: left; width: 38%; margin: 0 1rem 0.5rem 0; }
+  .classic-about .classic-photo img { margin-top: 0.3rem; }
+  .classic-about .classic-text h2 { font-size: 1.9rem; }
+  .classic-about::after { content: ""; display: block; clear: both; }
+  .home-page h2#background { font-size: 1.9rem; }
+}
+
+/* Fixes after preview */
+.navbar .navbar-collapse { order: 0; }
+.navbar #quarto-search { order: 1; margin-left: auto; }
+.navbar .navbar-brand-container { order: 2; }
+.research-page #quarto-content main.content {
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+@media (max-width: 767px) {
+  .navbar .navbar-brand-container { order: 1; min-width: 0; }
+  .navbar #quarto-search { order: 2; margin-left: auto; }
+  .navbar .navbar-toggler { order: 3; }
+  .navbar .navbar-collapse { order: 4; }
+  .navbar .navbar-title { font-size: 1.55rem; }
+  .classic-about .classic-text h2 { font-size: 1.6rem; margin-bottom: 0.6rem; }
+  .classic-about .lead-line { font-size: 1.1rem; }
+}
+.navbar { padding-left: 0 !important; padding-right: 0 !important; }
+/* Panel extends outward so its text keeps the shared left edge */
+.research-page #quarto-content main.content {
+  margin-left: calc(-1 * clamp(1.25rem, 3vw, 2.5rem));
+  margin-right: calc(-1 * clamp(1.25rem, 3vw, 2.5rem));
+}
+@media (max-width: 767px) {
+  .research-page #quarto-content main.content { margin-left: calc(-1 * var(--classic-gutter)); margin-right: calc(-1 * var(--classic-gutter)); padding: 1.25rem var(--classic-gutter); }
+}
+
+/* Calmer section headings (Derek, Dec 11) */
+:root { --fs-section: clamp(1.6rem, 1.3rem + 1vw, 2.1rem); }
+
+/* Research on plain white; lead paragraph toned down (Derek, Dec 11) */
+.research-page #quarto-content main.content { background: transparent; padding: 0; margin: 0; }
+.classic-about .lead-line { font-size: 1.15em; font-weight: 400; }
+@media (max-width: 767px) { .classic-about .lead-line { font-size: 1.08em; } }
+
+/* ===== Audit fixes (Dec 11) ===== */
+
+/* 1. Tablet widths (768-991px) collapse the nav too: use the phone header layout there */
+@media (max-width: 991.98px) {
+  .navbar { padding-top: 0.35rem; padding-bottom: 0.75rem; }
+  .navbar .navbar-brand-container { order: 1; width: auto; flex: 1; min-width: 0; margin-top: 0; }
+  .navbar .navbar-title { font-size: clamp(1.55rem, 1rem + 2.4vw, 2.4rem); white-space: nowrap; }
+  .navbar #quarto-search { order: 2; margin-left: auto; }
+  .navbar .navbar-toggler { order: 3; margin-left: 0.5rem; }
+  .navbar .navbar-collapse { order: 4; width: 100%; }
+  .navbar .navbar-nav .nav-link { padding-left: 0 !important; }
+}
+
+/* 2. Footer: same column as the content, with breathing room above */
+.nav-footer {
+  margin-top: 4rem;
+  padding-left: max(var(--classic-gutter), calc((100vw - var(--classic-width)) / 2 + var(--classic-gutter)));
+  padding-right: max(var(--classic-gutter), calc((100vw - var(--classic-width)) / 2 + var(--classic-gutter)));
+}
+.nav-footer .nav-footer-left, .nav-footer .nav-footer-right { padding: 0; }
+
+/* 3. Consistent rhythm: page title, then sections */
+#title-block-header { margin-bottom: 2rem; }
+main h2 { margin-top: 3rem; margin-bottom: 1rem; }
+main h3 { margin-top: 1.75rem; margin-bottom: 0.4rem; }
+#title-block-header + section > h2:first-child,
+#title-block-header + h2,
+main > section:first-of-type > h2:first-child { margin-top: 0; }
+.home-page h2#background { margin-top: 3.5rem; }
+
+/* 4. Inline code (R package names) in site colors, not Bootstrap pink */
+main code:not(pre code) {
+  color: var(--classic-navy);
+  background: var(--classic-cream);
+  padding: 0.05em 0.35em;
+  border-radius: 3px;
+  font-size: 0.88em;
+}
+
+footer.footer { background: var(--classic-cream); margin-top: 4rem; }
+footer.footer .nav-footer {
+  max-width: var(--classic-width) !important;
+  margin: 0 auto !important;
+  padding: 1rem var(--classic-gutter) !important;
+  background: transparent;
+}
+footer.footer .nav-footer-left { text-align: left; }
+footer.footer .nav-footer-left p { margin: 0; }
+
+/* Research is now a plain white page: show its title like every other page */
+.research-page #title-block-header { display: block; }
+
+/* ===== Menu (Dec 13): horizontal row on desktop; "Menu" dropdown on tablets and phones ===== */
+.navbar .navbar-nav .nav-link { padding-left: 0 !important; }
+@media (min-width: 992px) {
+  .navbar .navbar-nav { flex-direction: row; }
+  .navbar .navbar-nav .nav-link { padding-right: 1.25rem !important; }
+}
+@media (max-width: 991.98px) {
+  .navbar { padding-top: 0.6rem; padding-bottom: 0.75rem; }
+  .navbar .navbar-brand-container { order: 1; flex: 1; width: auto; min-width: 0; margin: 0 !important; }
+  .navbar .navbar-title { font-size: clamp(1.6rem, 1rem + 2.6vw, 2.4rem); white-space: nowrap; }
+  .navbar #quarto-search { display: none; }
+  .navbar .navbar-toggler {
+    order: 2; margin-left: auto; border: 0; padding: 0.1rem 0 0.1rem 0.75rem;
+    display: flex; flex-direction: column; align-items: center; gap: 0.1rem;
+    color: var(--classic-navy); box-shadow: none !important;
+  }
+  .navbar .navbar-toggler::before {
+    content: "Menu"; font-family: "Poppins", sans-serif; font-weight: 600;
+    font-size: 0.72rem; line-height: 1; color: var(--classic-navy);
+  }
+  .navbar .navbar-toggler-icon {
+    width: 1.6rem; height: 1.6rem;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23002a6c' stroke-linecap='round' stroke-width='2.4' d='M5 8h20M5 15h20M5 22h20'/%3e%3c/svg%3e") !important;
+  }
+  .navbar .navbar-collapse { order: 3; width: 100%; }
+  .navbar .navbar-collapse .navbar-nav { flex-direction: column; padding: 0.5rem 0 0.25rem; }
+  .navbar .navbar-collapse .nav-link { font-size: 1.05rem; padding: 0.55rem 0 !important; border-top: 1px solid rgba(0, 42, 108, 0.12); }
+}
+
+/* ===== Research abstracts: first two lines, then "Read more" (Dec 13) ===== */
+.abstract p:last-child { margin-bottom: 0; }
+.abstract.is-collapsed {
+  max-height: var(--abstract-limit, 3.4em);
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, #000 60%, rgba(0,0,0,0.35) 100%);
+  mask-image: linear-gradient(to bottom, #000 60%, rgba(0,0,0,0.35) 100%);
+}
+.abstract-toggle {
+  display: inline-block;
+  margin: 0.35rem 0 1.75rem;
+  padding: 0.3rem 0;
+  border: 0;
+  background: none;
+  font: 600 0.95rem/1.2 "Poppins", sans-serif;
+  color: var(--classic-active);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.abstract-toggle:hover { color: var(--classic-navy); }
+.abstract-toggle:focus-visible { outline: 2px solid var(--classic-active); outline-offset: 3px; }
+.abstract-toggle::after { content: " \2193"; text-decoration: none; display: inline-block; margin-left: 0.2em; }
+.abstract-toggle[aria-expanded="true"]::after { content: " \2191"; }
+@media print { .abstract.is-collapsed { max-height: none; -webkit-mask-image: none; mask-image: none; } .abstract-toggle { display: none; } }
