@@ -26,8 +26,10 @@ We examine Latino party identification across 34 years using 35 national surveys
 
 ## Working Papers
 
-### "Non-Ideological Latinos: Disengagement, Identity, and the Limits of the Moderate-as-Swing-Voter Frame"
-Under review, *Journal of Race, Ethnicity, and Politics*.
+### "Not Sure Is Not Moderate: Latinos Hidden in the Ideological Middle"
+Revise and resubmit, *Journal of Race, Ethnicity, and Politics*.
+
+Survey researchers often treat respondents who answer "not sure" to the standard personal ideology question as moderates. I show that this choice matters for survey respondents overall and especially for Latino survey takers. Using the Cooperative Election Study from 2012 to 2024, supplemented by the ANES and CMPS, I show that Latino and Black citizens answer "not sure" at about twice the rate of White and Asian citizens, largely accounted for by differences in resources and political information. These not-sures vote far less, have weaker partisan attachments, and mostly cannot place the parties ideologically. While part of this may reflect survey satisficing, gaps between not-sures and moderates in partisan attachments and ideological familiarity remain even after relevant controls are added. Not-sures in every group also have less constrained policy views, and among economic conservatives, Latino and Asian not-sures hold more liberal immigration views than moderates. Lastly, compared to Latino moderates, Latino not-sures moved towards Republican vote preference from 2012 to 2024. "Not sure" identifies respondents who are off of the ideological labels entirely, not centrists, and should be measured as its own category.
 
 ### "Bringing Retrospection Back In: How the Economy Shapes Latino Voting in the US"
 With Tyler Reny, Joshua Dyck, and Gregg Johnson.

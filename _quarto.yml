@@ -19,6 +19,7 @@ website:
     background: light
     title: "Derek Wakefield"
     pinned: true
+    collapse: false
     left:
       - text: "Home"
         href: index.qmd
@@ -32,8 +33,6 @@ website:
         href: media.qmd
       - text: "CV"
         href: cv.qmd
-      - text: "Now"
-        href: now.qmd
   page-footer:
     left: "© 2026 Derek Wakefield"
     right:

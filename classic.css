@@ -262,3 +262,32 @@ footer.footer .nav-footer-left p { margin: 0; }
 
 /* Research is now a plain white page: show its title like every other page */
 .research-page #title-block-header { display: block; }
+
+/* ===== Horizontal nav at every width (Derek, Dec 13) =====
+   The nav never folds into a menu button; on narrow screens the links wrap. */
+.navbar .navbar-nav { flex-direction: row; flex-wrap: wrap; column-gap: 0; }
+.navbar .navbar-nav .nav-link { padding: 0.35rem 1rem 0.35rem 0 !important; }
+.navbar .nav-item:first-child .nav-link { padding-left: 0 !important; }
+@media (max-width: 991.98px) {
+  .navbar { padding-top: 0.5rem; padding-bottom: 0.9rem; }
+  .navbar .navbar-collapse { order: 0; flex: 1; width: auto; display: flex !important; }
+  .navbar #quarto-search { order: 1; margin-left: auto; }
+  .navbar .navbar-brand-container { order: 2; width: 100%; flex: none; margin-top: 0.1rem; }
+  .navbar .navbar-title { white-space: normal; }
+}
+@media (max-width: 767px) {
+  .navbar .navbar-nav .nav-link { font-size: 0.9rem; padding-right: 0.8rem !important; }
+  .navbar .navbar-title { font-size: 1.7rem; }
+}
+.navbar .navbar-container > .navbar-nav { order: 0; flex: 1 1 auto; max-height: none; overflow: visible; margin-right: 0 !important; }
+.navbar .navbar-container > #quarto-search { order: 1; }
+.navbar .navbar-container > .navbar-brand-container { order: 2; width: 100%; flex: none; margin: 0.1rem 0 0 !important; }
+@media (max-width: 767px) {
+  .navbar #quarto-search { display: none; }
+  .navbar .navbar-nav .nav-link { font-size: 0.82rem; padding-right: 0.6rem !important; }
+  .navbar .navbar-container > .navbar-brand-container .navbar-title { white-space: nowrap; font-size: 1.75rem; }
+}
+.navbar .navbar-nav .nav-link { padding-left: 0 !important; }
+@media (max-width: 767px) {
+  .navbar .navbar-nav .nav-link { font-size: clamp(0.74rem, 0.55rem + 0.9vw, 0.82rem); padding-right: clamp(0.45rem, 1.6vw, 0.6rem) !important; }
+}
