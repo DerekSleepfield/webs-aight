@@ -19,7 +19,7 @@ website:
     background: light
     title: "Derek Wakefield"
     pinned: true
-    collapse: false
+    collapse-below: lg
     left:
       - text: "Home"
         href: index.qmd

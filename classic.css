@@ -263,31 +263,31 @@ footer.footer .nav-footer-left p { margin: 0; }
 /* Research is now a plain white page: show its title like every other page */
 .research-page #title-block-header { display: block; }
 
-/* ===== Horizontal nav at every width (Derek, Dec 13) =====
-   The nav never folds into a menu button; on narrow screens the links wrap. */
-.navbar .navbar-nav { flex-direction: row; flex-wrap: wrap; column-gap: 0; }
-.navbar .navbar-nav .nav-link { padding: 0.35rem 1rem 0.35rem 0 !important; }
-.navbar .nav-item:first-child .nav-link { padding-left: 0 !important; }
-@media (max-width: 991.98px) {
-  .navbar { padding-top: 0.5rem; padding-bottom: 0.9rem; }
-  .navbar .navbar-collapse { order: 0; flex: 1; width: auto; display: flex !important; }
-  .navbar #quarto-search { order: 1; margin-left: auto; }
-  .navbar .navbar-brand-container { order: 2; width: 100%; flex: none; margin-top: 0.1rem; }
-  .navbar .navbar-title { white-space: normal; }
-}
-@media (max-width: 767px) {
-  .navbar .navbar-nav .nav-link { font-size: 0.9rem; padding-right: 0.8rem !important; }
-  .navbar .navbar-title { font-size: 1.7rem; }
-}
-.navbar .navbar-container > .navbar-nav { order: 0; flex: 1 1 auto; max-height: none; overflow: visible; margin-right: 0 !important; }
-.navbar .navbar-container > #quarto-search { order: 1; }
-.navbar .navbar-container > .navbar-brand-container { order: 2; width: 100%; flex: none; margin: 0.1rem 0 0 !important; }
-@media (max-width: 767px) {
-  .navbar #quarto-search { display: none; }
-  .navbar .navbar-nav .nav-link { font-size: 0.82rem; padding-right: 0.6rem !important; }
-  .navbar .navbar-container > .navbar-brand-container .navbar-title { white-space: nowrap; font-size: 1.75rem; }
-}
+/* ===== Menu (Dec 13): horizontal row on desktop; "Menu" dropdown on tablets and phones ===== */
 .navbar .navbar-nav .nav-link { padding-left: 0 !important; }
-@media (max-width: 767px) {
-  .navbar .navbar-nav .nav-link { font-size: clamp(0.74rem, 0.55rem + 0.9vw, 0.82rem); padding-right: clamp(0.45rem, 1.6vw, 0.6rem) !important; }
+@media (min-width: 992px) {
+  .navbar .navbar-nav { flex-direction: row; }
+  .navbar .navbar-nav .nav-link { padding-right: 1.25rem !important; }
+}
+@media (max-width: 991.98px) {
+  .navbar { padding-top: 0.6rem; padding-bottom: 0.75rem; }
+  .navbar .navbar-brand-container { order: 1; flex: 1; width: auto; min-width: 0; margin: 0 !important; }
+  .navbar .navbar-title { font-size: clamp(1.6rem, 1rem + 2.6vw, 2.4rem); white-space: nowrap; }
+  .navbar #quarto-search { display: none; }
+  .navbar .navbar-toggler {
+    order: 2; margin-left: auto; border: 0; padding: 0.1rem 0 0.1rem 0.75rem;
+    display: flex; flex-direction: column; align-items: center; gap: 0.1rem;
+    color: var(--classic-navy); box-shadow: none !important;
+  }
+  .navbar .navbar-toggler::before {
+    content: "Menu"; font-family: "Poppins", sans-serif; font-weight: 600;
+    font-size: 0.72rem; line-height: 1; color: var(--classic-navy);
+  }
+  .navbar .navbar-toggler-icon {
+    width: 1.6rem; height: 1.6rem;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23002a6c' stroke-linecap='round' stroke-width='2.4' d='M5 8h20M5 15h20M5 22h20'/%3e%3c/svg%3e") !important;
+  }
+  .navbar .navbar-collapse { order: 3; width: 100%; }
+  .navbar .navbar-collapse .navbar-nav { flex-direction: column; padding: 0.5rem 0 0.25rem; }
+  .navbar .navbar-collapse .nav-link { font-size: 1.05rem; padding: 0.55rem 0 !important; border-top: 1px solid rgba(0, 42, 108, 0.12); }
 }
