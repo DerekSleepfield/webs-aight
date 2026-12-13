@@ -8,44 +8,91 @@ body-classes: research-page
 ### "Misengaged, Not Disengaged: How Campaigns Persuade Latino Voters with Economic Messaging"
 *[Princeton DataSpace](https://dataspace.princeton.edu/handle/88435/dsp01w9505378n)*
 
+::: {.abstract}
 Latino voters are usually assumed to trend Democratic, yet between a quarter and a third consistently back Republicans — including Republicans who use inflammatory rhetoric about immigrants. Latino independents, meanwhile, are one of the lowest-participating groups in American elections, and their persistent non-partisanship suggests that more immigration messaging is unlikely to move them. Issue polls show Latinos rank economic concerns (jobs, taxes, inflation) and social-service spending (healthcare, education) above immigration. My dissertation asks whether economic and social-service appeals can persuade and engage these voters.
 
 I argue these appeals can land precisely because Latinos have been relatively underexposed to them. Using television ads from CMAG/Kantar Media (via the Wisconsin Advertising Project and the Wesleyan Media Project), I find that Democratic Spanish-language ads concentrate on immigration and neglect economic and social-service topics, while Republican Spanish-language ads span a wider range — economics, social services, even pro-immigrant stances. Democrats still hold a roughly 5-to-1 Spanish-language ad-volume advantage, but they spend that advantage on a narrow message.
+:::
 
 ## Publications
 
 ### "It's the Economy: The Effect of Economic Policy Appeals on Latino Independents"
 *Political Behavior* (2025). [Free read](https://rdcu.be/d7JV7) · [DOI](https://doi.org/10.1007/s11109-025-10004-y)
 
+::: {.abstract}
 Studies of minority voters have long considered the role of both ethnic identities and economic interests. However, research on Latino voters emphasizes ethnic identity and the related issue of immigration while downplaying the potential persuasive effect of rhetoric on economics, such as jobs and inflation, and on social services, such as healthcare and education. To address this gap, I fielded three survey experiments with online samples of Latino Democrats, independents, and Republicans, who evaluated candidate messages that varied in their partisan source and policy rhetoric. While Latino Democrats and Republicans positively evaluated in-party messages regardless of policy, Latino independents reacted most positively to either party's economic messages. Meanwhile, both positive and negative messages about undocumented immigration were generally more polarizing than persuasive. These findings demonstrate the need for more research on the potential persuasive effects of economic appeals on Latinos and other groups.
+:::
 
 ### "Partisan Change with Generational Turnover: Latino Party Identification from 1989 to 2023"
 With Bernard Fraga and Colin Fisk. *Journal of Race, Ethnicity, and Politics* (2025). [DOI](https://doi.org/10.1017/rep.2025.31)
 
-We examine Latino party identification across 34 years using 35 national surveys (n > 103,000) with Census-based post-stratification weights. From 2000–2012, a slight overall rise in Democratic identification was driven by foreign-born Latinos. After 2012, three patterns emerge: declining Democratic identification overall, rising Republican identification among foreign-born and older native-born Latinos, and accelerating Independent identification among native-born Millennial and Gen Z Latinos. Generational turnover and differences by nativity challenge prevailing theories of Latino partisan change.
+::: {.abstract}
+Narratives and studies of Latino partisanship often emphasize Democratic identification, but some have recently suggested a shift towards Republicans. We address these by examining Latino party identification over a 34-year period, leveraging 35 national surveys with a total of over 103,000 Latino respondents along with Census data to create post-stratified survey weights to correct for biases. We emphasize changing partisanship over time by nativity, birth cohorts, and by national origin. From 2000 to 2012, we observed a slight overall increase in Democratic identification and a decrease in Republican identification, but this was driven by foreign-born Latinos. After 2012, we see declining Democratic identification overall, greater Republican identification among foreign-born and older native-born Latinos, and accelerating Independent identification among native-born Millennial and Gen Z Latinos. These results show that generational turnover and differences by nativity challenge extant theories of Latino partisan change over time.
+:::
 
 ## Working Papers
 
 ### "Not Sure Is Not Moderate: Latinos Hidden in the Ideological Middle"
 Revise and resubmit, *Journal of Race, Ethnicity, and Politics*.
 
+::: {.abstract}
 Survey researchers often treat respondents who answer "not sure" to the standard personal ideology question as moderates. I show that this choice matters for survey respondents overall and especially for Latino survey takers. Using the Cooperative Election Study from 2012 to 2024, supplemented by the ANES and CMPS, I show that Latino and Black citizens answer "not sure" at about twice the rate of White and Asian citizens, largely accounted for by differences in resources and political information. These not-sures vote far less, have weaker partisan attachments, and mostly cannot place the parties ideologically. While part of this may reflect survey satisficing, gaps between not-sures and moderates in partisan attachments and ideological familiarity remain even after relevant controls are added. Not-sures in every group also have less constrained policy views, and among economic conservatives, Latino and Asian not-sures hold more liberal immigration views than moderates. Lastly, compared to Latino moderates, Latino not-sures moved towards Republican vote preference from 2012 to 2024. "Not sure" identifies respondents who are off of the ideological labels entirely, not centrists, and should be measured as its own category.
+:::
 
 ### "Bringing Retrospection Back In: How the Economy Shapes Latino Voting in the US"
 With Tyler Reny, Joshua Dyck, and Gregg Johnson.
 
+::: {.abstract}
 Recent Latino electoral behavior has swung sharply — from greater GOP support under Bush, to large Democratic margins under Obama, to renewed Republican support under Trump. Theories grounded in group identity or ideological alignment struggle to explain these patterns. We argue that retrospective economic voting is an under-appreciated driver of this volatility: Latinos' lower SES and weaker partisanship make them more economically responsive than other groups. Across three empirical strategies, and relative to White and Black Americans, we find that (1) Latino macropartisanship tracks economic conditions more closely, (2) Latino economic perceptions correlate more strongly with vote switching toward or away from incumbents, and (3) Latinos are more likely to reward or punish incumbents following changes in local unemployment. We close with implications for campaigns and theories of group voting.
+:::
 
 ### "Who's Targeting Latinos? How Democrats and Republicans Use Latino Identity Cues in Televised Campaign Ads from 2000–2016"
 With Ali Valenzuela and Chris Flores.
 
+::: {.abstract}
 We co-developed a coding scheme for Latino identity cues in CMAG TV ad data, 2000–2016. In areas with more Latinos, both parties have steadily increased their use of symbolic cues — Spanish messaging, Latino characters — over time. On immigration, the parties have diverged: Democrats use pro-immigrant Spanish-language messaging in majority-Latino areas; Republicans use anti-immigrant English-language messaging in low-Latino areas. Both parties are likely to keep pursuing Latino votes through non-immigration identity cues even as they polarize on immigration itself.
+:::
 
 ### "How the Young Lords Represent a Radical Latino Panethnic Identity"
 
+::: {.abstract}
 The Young Lords were a radical Puerto Rican group active in New York and Chicago in the 1960s and '70s. Their anti-establishment Latino political consciousness often put them at odds with other panethnic groups seeking institutional recognition from the U.S. government, businesses, and media. I examine how they tied community-based engagement and self-sufficiency to progressive politics on race, gender, sexuality, and class. I argue their organizational success came from foregrounding radical ideology while addressing immediate community concerns — economic opportunity, education, healthcare. Though the organization fell to factionalism, it offers an alternative conception of Latino panethnicity that diverges from the incorporation-oriented identity that eventually became dominant.
+:::
 
 ### "Where the Rinks Aren't: Race, Capital, and the Geography of Public Skating Infrastructure in Seven U.S. Metropolitan Areas"
 With Charlotte Lipman.
 
+::: {.abstract}
 Ice rinks are expensive investments: a sheet costs millions to build and needs constant subsidies to stay open, and where they sit is not random. Across seven metropolitan areas, we find that rinks sit in tracts that are less Black or Latino, and wealthier, than population alone would predict. Much of the gap tracks income, but in the most segregated metros a Black-or-Latino gap survives even a money-following benchmark. Still, because income inequality is mutually constituted alongside racial inequality, we interpret both as related rather than competing predictors. Where the rinks are, and aren't, provides a visible case of how recreational goods are provisioned, and of racial capitalism in infrastructural investment.
+:::
+
+```{=html}
+<script>
+/* Research page: show the first two lines of each abstract, with a Read more toggle. */
+(function () {
+  var blocks = document.querySelectorAll('.abstract');
+  if (!blocks.length) return;
+  blocks.forEach(function (el, i) {
+    var p = el.querySelector('p') || el;
+    var lh = parseFloat(getComputedStyle(p).lineHeight) || 28;
+    var limit = Math.round(lh * 2);
+    if (el.scrollHeight <= limit + 4) return;
+    if (!el.id) el.id = 'abstract-' + (i + 1);
+    el.classList.add('is-collapsed');
+    el.style.setProperty('--abstract-limit', limit + 'px');
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'abstract-toggle';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-controls', el.id);
+    btn.textContent = 'Read more';
+    btn.addEventListener('click', function () {
+      var open = el.classList.toggle('is-collapsed') === false;
+      btn.setAttribute('aria-expanded', String(open));
+      btn.textContent = open ? 'Show less' : 'Read more';
+    });
+    el.after(btn);
+  });
+})();
+</script>
+```
